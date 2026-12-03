@@ -1,0 +1,27 @@
+File name:           ACQUISITION_HOME/Downloads/capture/c17s_first_wifi_boot.pcap
+File type:           Wireshark/tcpdump/... - pcap
+File encapsulation:  Ethernet
+File timestamp precision:  microseconds (6)
+Packet size limit:   file hdr: 262144 bytes
+Number of packets:   1,178 k
+File size:           1,348 MB
+Data size:           1,329 MB
+Capture duration:    28094.529818 seconds
+First packet time:   2026-11-19 06:52:28.849992
+Last packet time:    2026-11-19 14:40:43.379810
+Data byte rate:      47 kBps
+Data bit rate:       378 kbps
+Average packet size: 1128.15 bytes
+Average packet rate: 41 packets/s
+SHA256:              9a6d754b64be78b964a3d5668cb251b9df0b5074d61105c8abe3e18b48caf470
+RIPEMD160:           b4bb1757b283df41563480789e78c43e3fb9f348
+SHA1:                59dc842ef2fa7e090ba282f09c7271129e770cab
+Strict time order:   False
+Number of interfaces in file: 1
+Interface #0 info:
+                     Encapsulation = Ethernet (1 - ether)
+                     Capture length = 262144
+                     Time precision = microseconds (6)
+                     Time ticks per second = 1000000
+                     Number of stat entries = 0
+                     Number of packets = 1178447

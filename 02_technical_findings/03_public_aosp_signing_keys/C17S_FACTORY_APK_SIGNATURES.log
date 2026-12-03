@@ -1,0 +1,2421 @@
+Factory-state APK signature audit (images only)
+date_utc: 2026-11-06T13:46:13Z
+apksigner: 0.9
+root: extracted_super
+reference AOSP platform test key SHA-256: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+
+==================== extracted_super/product/app/FaceUnlockLauncher/FaceUnlockLauncher.apk
+rc=0 apk_sha256=4ace2b3934af3df7daf08c10e97e1f4e7d3a654a187c5c28d2b127bfaa7413ca bytes=1995763
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: C=US, O=Android, CN=Android Debug
+Signer #1 certificate SHA-256 digest: 1a97a9c02f66d900382af2983015739e9b670ae8832cf3a0954ae56df9a7c180
+Signer #1 certificate SHA-1 digest: fa2ccbd59c9d806b5cf8f25977be4eafb0d370e0
+Signer #1 certificate MD5 digest: 569b17829b275e4741e2f6b972af54a2
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 1b56cfb6163d7ad77b6d2f30c62f09d5f3045edd3060960bc2555dd479ef8296
+Signer #1 public key SHA-1 digest: 3281421eb14a60ead74e3ba6af94ae1cedf5606a
+Signer #1 public key MD5 digest: 36c40e8b310827eda5cb0d5f5d7347ba
+
+==================== extracted_super/product/app/GoogleLocationHistory/GoogleLocationHistory.apk
+rc=0 apk_sha256=883bdabea7146ca5de25dfa2f8a983bf71aa3e61b86dcd37a751651a6897026f bytes=45904
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: 8a2978953e4442cd719fc953e40ef899c965d71599a27ba973e884f014d74a2d
+Signer #1 certificate SHA-1 digest: 09b3e0b0e7995718fd4328e851b72ab6420748c9
+Signer #1 certificate MD5 digest: c20bb7959492b4ccae1cbafeb81c588b
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: ece33e66668069e55aa3f833deacd625a970191290ba9710d5f6a0478a0aff05
+Signer #1 public key SHA-1 digest: 6f1d15a9e99f4aaadcdc42c0c0b49a72f46c46da
+Signer #1 public key MD5 digest: 8f0550e5573f5015b4ed97765c84d1c4
+
+==================== extracted_super/product/app/Maps/Maps.apk
+rc=1 apk_sha256=6f24cc2a0928ca799161689095a327663cce781039c17eb625636541966f411b bytes=145520241
+[stderr]
+DOES NOT VERIFY
+ERROR: JAR signer BNDLTOOL.RSA: JAR signature META-INF/BNDLTOOL.SF indicates the APK is signed using APK Signature Scheme v2 but no such signature was found. Signature stripped?
+ERROR: JAR signer BNDLTOOL.RSA: JAR signature META-INF/BNDLTOOL.SF indicates the APK is signed using APK Signature Scheme v3 but no such signature was found. Signature stripped?
+
+==================== extracted_super/product/app/ModuleMetadataGooglePrebuilt/ModuleMetadataGooglePrebuilt.apk
+rc=0 apk_sha256=48d7ba94f0f7d751352b864a750c41b5f3aec6adddec79b3229dd2df9311a691 bytes=25167
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: true
+Number of signers: 1
+Signer #1 certificate DN: CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: bf62231e28f08542755cf33c9dd83c5d1d0fa3206450efbc4c3ff3d5fda0330f
+Signer #1 certificate SHA-1 digest: 8e017ef64bdca26698fe60ec8f45fcf9819f1f4d
+Signer #1 certificate MD5 digest: a784cc1de9f77ffc642cdc9213e7a1d5
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 4096
+Signer #1 public key SHA-256 digest: 8f3705e95efc1426c74a479add26c258e47d33846ff62bcf2472929a50aac032
+Signer #1 public key SHA-1 digest: 1ce08be0fc7052bcd1df863e83fc5c9e24cddd2c
+Signer #1 public key MD5 digest: fcad76c6c04dd5fe29b21834403e456e
+Source Stamp Signer certificate DN: CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US
+Source Stamp Signer certificate SHA-256 digest: 3257d599a49d2c961a471ca9843f59d341a405884583fc087df4237b733bbd6d
+Source Stamp Signer certificate SHA-1 digest: b1af3a0bf998aeede1a8716a539e5a59da1d86d6
+Source Stamp Signer certificate MD5 digest: 577b8a9fbc7e308321aec6411169d2fb
+Source Stamp Signer key algorithm: RSA
+Source Stamp Signer key size (bits): 4096
+Source Stamp Signer public key SHA-256 digest: 4c53c1d28f2ecceadcb1351603f0b702615b3454b6e30070de759359f241b802
+Source Stamp Signer public key SHA-1 digest: 188b067a9ee881bde55dabe0f8f7ecb320b1a091
+Source Stamp Signer public key MD5 digest: 965afac83f033aa037a54482eb6922d5
+
+==================== extracted_super/product/app/WearAgingTest/WearAgingTest.apk
+rc=0 apk_sha256=7e4add0831f6645d369b7efb31beeed20758df648ac673d4fdfcf8b010064d05 bytes=13972104
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/product/app/WearAppDialStore/WearAppDialStore.apk
+rc=0 apk_sha256=8ac0787bb1a7289166f413a11f3b21d64570636fea26e125493287483e597dd4 bytes=7270858
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/product/app/WearAppFreeze/WearAppFreeze.apk
+rc=0 apk_sha256=2f2fd1b437e15b8e8742945dafe7a86d9b20aac63ffafcd7ec0855b61fe0a6e1 bytes=3277552
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/product/app/WearBluetoothSettings/WearBluetoothSettings.apk
+rc=0 apk_sha256=a1c49790c37c98d58fce7188032989e8e0ab0f64f35286d40fdb841e8a32e6ca bytes=3538095
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/product/app/WearBreath/WearBreath.apk
+rc=0 apk_sha256=34bcaaab8b8296a957ba6ebe971af3f9844ef4ea094a86c762ae96dda95da9e1 bytes=4586499
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/product/app/WearBrowserLightning/WearBrowserLightning.apk
+rc=0 apk_sha256=702d994c0394c0f48b5e837592460b68bb5b3e86335910a6a7e9b48b74acaf40 bytes=4471292
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/product/app/WearCalendar/WearCalendar.apk
+rc=0 apk_sha256=66b328e81a9f7dec2002111e326fefbe7bf6dec0ca82fe45e28d99ed9990a636 bytes=2508709
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/product/app/WearCamera/WearCamera.apk
+rc=0 apk_sha256=e2ecaf8e4131cab2fd898c96e123b11844e149fa03d9b42b0f5d3b978c11a844 bytes=5737265
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/product/app/WearCleanTaskPro/WearCleanTaskPro.apk
+rc=0 apk_sha256=794bde9d636f94e77a89d8e7a64e069bb676c31922cb430f0762342f8ab02be0 bytes=2370797
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/product/app/WearClock/WearClock.apk
+rc=0 apk_sha256=ee7fe9bc4d35f7fce2c39a4163a2082056d8427d7aaf9456d9fd94cd0cd6adf5 bytes=6430980
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/product/app/WearConfig/WearConfig.apk
+rc=0 apk_sha256=4319176ffaff587e8a944fc6e6d48c06651ee9ab216df6eecca82cd4d0ef1ad2 bytes=1794095
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/product/app/WearDevicemsg/WearDevicemsg.apk
+rc=0 apk_sha256=4a67d6186fbe54c487d816ab9000788722376722149a543f69a1969d05dfccb0 bytes=8172512
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/product/app/WearDialerContacts/WearDialerContacts.apk
+rc=0 apk_sha256=f5b5097ea56e078e75b8d1e46bd7e47be6e910386de2a8fed47114744d2f68bf bytes=3844760
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/product/app/WearFileManager/WearFileManager.apk
+rc=0 apk_sha256=3a397ad0b92c03f01e47d13465d4a9955eda7b53c510750784a16d1af8a9233f bytes=3372482
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/product/app/WearFitnessUart/WearFitnessUart.apk
+rc=0 apk_sha256=12c6be13ea2c7992f1c236cbaf0e42bea4b217c609c46b8cacc5db94ff8be559 bytes=30633532
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/product/app/WearGallerySquare/WearGallerySquare.apk
+rc=0 apk_sha256=3111ea0dce0618e1ba704ffb768653936f0f4b8627ff4937a9935480489d3d75 bytes=32246830
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/product/app/WearHealthStepUart/WearHealthStepUart.apk
+rc=0 apk_sha256=1cc4e184ef6a2442699424a22f99adeb9dd57bb0c9af788aa7c8c47565dbd781 bytes=389950
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/product/app/WearHeartRateUart/WearHeartRateUart.apk
+rc=0 apk_sha256=f1f1c2ee7b1572ff72492e43b65a6975fb73b156501b6e61da02d70aa18752cf bytes=4569178
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/product/app/WearHomeSettings/WearHomeSettings.apk
+rc=0 apk_sha256=99b237384a4e8840568e5909fd86b1801f941af035f6048295d01ef942e49bf6 bytes=3645831
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/product/app/WearHomeSportDM101/WearHomeSportDM101.apk
+rc=0 apk_sha256=856fe9c65ad231852fb99b0c570b7a166d109f139eb0c241e978bdf966d39487 bytes=16031362
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/product/app/WearInChargingUi/WearInChargingUi.apk
+rc=0 apk_sha256=e751afc5344077b54dd43aa5e5aa7b4a2e2a7fbff51fe93ad417d909d9ad7bb7 bytes=1820317
+Verifies
+Verified using v1 scheme (JAR signing): true
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+WARNING: META-INF/androidx.activity_activity.version not protected by signature. Unauthorized modifications to this JAR entry will not be detected. Delete or move the entry outside of META-INF/.
+WARNING: META-INF/androidx.appcompat_appcompat-resources.version not protected by signature. Unauthorized modifications to this JAR entry will not be detected. Delete or move the entry outside of META-INF/.
+WARNING: META-INF/androidx.appcompat_appcompat.version not protected by signature. Unauthorized modifications to this JAR entry will not be detected. Delete or move the entry outside of META-INF/.
+WARNING: META-INF/androidx.arch.core_core-runtime.version not protected by signature. Unauthorized modifications to this JAR entry will not be detected. Delete or move the entry outside of META-INF/.
+WARNING: META-INF/androidx.core_core.version not protected by signature. Unauthorized modifications to this JAR entry will not be detected. Delete or move the entry outside of META-INF/.
+WARNING: META-INF/androidx.cursoradapter_cursoradapter.version not protected by signature. Unauthorized modifications to this JAR entry will not be detected. Delete or move the entry outside of META-INF/.
+WARNING: META-INF/androidx.customview_customview.version not protected by signature. Unauthorized modifications to this JAR entry will not be detected. Delete or move the entry outside of META-INF/.
+WARNING: META-INF/androidx.drawerlayout_drawerlayout.version not protected by signature. Unauthorized modifications to this JAR entry will not be detected. Delete or move the entry outside of META-INF/.
+WARNING: META-INF/androidx.fragment_fragment.version not protected by signature. Unauthorized modifications to this JAR entry will not be detected. Delete or move the entry outside of META-INF/.
+WARNING: META-INF/androidx.interpolator_interpolator.version not protected by signature. Unauthorized modifications to this JAR entry will not be detected. Delete or move the entry outside of META-INF/.
+WARNING: META-INF/androidx.lifecycle_lifecycle-livedata-core.version not protected by signature. Unauthorized modifications to this JAR entry will not be detected. Delete or move the entry outside of META-INF/.
+WARNING: META-INF/androidx.lifecycle_lifecycle-livedata.version not protected by signature. Unauthorized modifications to this JAR entry will not be detected. Delete or move the entry outside of META-INF/.
+WARNING: META-INF/androidx.lifecycle_lifecycle-runtime.version not protected by signature. Unauthorized modifications to this JAR entry will not be detected. Delete or move the entry outside of META-INF/.
+WARNING: META-INF/androidx.lifecycle_lifecycle-viewmodel.version not protected by signature. Unauthorized modifications to this JAR entry will not be detected. Delete or move the entry outside of META-INF/.
+WARNING: META-INF/androidx.loader_loader.version not protected by signature. Unauthorized modifications to this JAR entry will not be detected. Delete or move the entry outside of META-INF/.
+WARNING: META-INF/androidx.savedstate_savedstate.version not protected by signature. Unauthorized modifications to this JAR entry will not be detected. Delete or move the entry outside of META-INF/.
+WARNING: META-INF/androidx.vectordrawable_vectordrawable-animated.version not protected by signature. Unauthorized modifications to this JAR entry will not be detected. Delete or move the entry outside of META-INF/.
+WARNING: META-INF/androidx.vectordrawable_vectordrawable.version not protected by signature. Unauthorized modifications to this JAR entry will not be detected. Delete or move the entry outside of META-INF/.
+WARNING: META-INF/androidx.versionedparcelable_versionedparcelable.version not protected by signature. Unauthorized modifications to this JAR entry will not be detected. Delete or move the entry outside of META-INF/.
+WARNING: META-INF/androidx.viewpager_viewpager.version not protected by signature. Unauthorized modifications to this JAR entry will not be detected. Delete or move the entry outside of META-INF/.
+
+==================== extracted_super/product/app/WearLanguageSettings/WearLanguageSettings.apk
+rc=0 apk_sha256=ad38056134b1c3fa0f533022962dd2b3023e59f78c4563cfca2e29cd800b3ab6 bytes=4542897
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/product/app/WearLatinIME/WearLatinIME.apk
+rc=0 apk_sha256=8d0973616f27841504c818a19c53104c5c65ea8fe5a267bb8c071b6630aad80d bytes=19039754
+Verifies
+Verified using v1 scheme (JAR signing): true
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: 28bbfe4a7b97e74681dc55c2fbb6ccb8d6c74963733f6af6ae74d8c3a6e879fd
+Signer #1 certificate SHA-1 digest: 5b368cff2da2686996bc95eac190eaa4f5630fe5
+Signer #1 certificate MD5 digest: 5dc8201f7db1ba4b9c8fc44146c5bcc2
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 2b59625f19b7d0d143a69fb7a02d42b151480ddfe60b0572070ac24afca212a0
+Signer #1 public key SHA-1 digest: 7950e559460894d1a4d2d340aec307e09e694b24
+Signer #1 public key MD5 digest: 71cc2aec99a25cb5ace19ff344aa3a46
+WARNING: META-INF/androidx.activity_activity.version not protected by signature. Unauthorized modifications to this JAR entry will not be detected. Delete or move the entry outside of META-INF/.
+WARNING: META-INF/androidx.arch.core_core-runtime.version not protected by signature. Unauthorized modifications to this JAR entry will not be detected. Delete or move the entry outside of META-INF/.
+WARNING: META-INF/androidx.asynclayoutinflater_asynclayoutinflater.version not protected by signature. Unauthorized modifications to this JAR entry will not be detected. Delete or move the entry outside of META-INF/.
+WARNING: META-INF/androidx.coordinatorlayout_coordinatorlayout.version not protected by signature. Unauthorized modifications to this JAR entry will not be detected. Delete or move the entry outside of META-INF/.
+WARNING: META-INF/androidx.core_core.version not protected by signature. Unauthorized modifications to this JAR entry will not be detected. Delete or move the entry outside of META-INF/.
+WARNING: META-INF/androidx.cursoradapter_cursoradapter.version not protected by signature. Unauthorized modifications to this JAR entry will not be detected. Delete or move the entry outside of META-INF/.
+WARNING: META-INF/androidx.customview_customview.version not protected by signature. Unauthorized modifications to this JAR entry will not be detected. Delete or move the entry outside of META-INF/.
+WARNING: META-INF/androidx.documentfile_documentfile.version not protected by signature. Unauthorized modifications to this JAR entry will not be detected. Delete or move the entry outside of META-INF/.
+WARNING: META-INF/androidx.drawerlayout_drawerlayout.version not protected by signature. Unauthorized modifications to this JAR entry will not be detected. Delete or move the entry outside of META-INF/.
+WARNING: META-INF/androidx.fragment_fragment.version not protected by signature. Unauthorized modifications to this JAR entry will not be detected. Delete or move the entry outside of META-INF/.
+WARNING: META-INF/androidx.interpolator_interpolator.version not protected by signature. Unauthorized modifications to this JAR entry will not be detected. Delete or move the entry outside of META-INF/.
+WARNING: META-INF/androidx.legacy_legacy-support-core-ui.version not protected by signature. Unauthorized modifications to this JAR entry will not be detected. Delete or move the entry outside of META-INF/.
+WARNING: META-INF/androidx.legacy_legacy-support-core-utils.version not protected by signature. Unauthorized modifications to this JAR entry will not be detected. Delete or move the entry outside of META-INF/.
+WARNING: META-INF/androidx.lifecycle_lifecycle-livedata-core.version not protected by signature. Unauthorized modifications to this JAR entry will not be detected. Delete or move the entry outside of META-INF/.
+WARNING: META-INF/androidx.lifecycle_lifecycle-runtime.version not protected by signature. Unauthorized modifications to this JAR entry will not be detected. Delete or move the entry outside of META-INF/.
+WARNING: META-INF/androidx.lifecycle_lifecycle-viewmodel.version not protected by signature. Unauthorized modifications to this JAR entry will not be detected. Delete or move the entry outside of META-INF/.
+WARNING: META-INF/androidx.loader_loader.version not protected by signature. Unauthorized modifications to this JAR entry will not be detected. Delete or move the entry outside of META-INF/.
+WARNING: META-INF/androidx.localbroadcastmanager_localbroadcastmanager.version not protected by signature. Unauthorized modifications to this JAR entry will not be detected. Delete or move the entry outside of META-INF/.
+WARNING: META-INF/androidx.media_media.version not protected by signature. Unauthorized modifications to this JAR entry will not be detected. Delete or move the entry outside of META-INF/.
+WARNING: META-INF/androidx.print_print.version not protected by signature. Unauthorized modifications to this JAR entry will not be detected. Delete or move the entry outside of META-INF/.
+WARNING: META-INF/androidx.savedstate_savedstate.version not protected by signature. Unauthorized modifications to this JAR entry will not be detected. Delete or move the entry outside of META-INF/.
+WARNING: META-INF/androidx.slidingpanelayout_slidingpanelayout.version not protected by signature. Unauthorized modifications to this JAR entry will not be detected. Delete or move the entry outside of META-INF/.
+WARNING: META-INF/androidx.swiperefreshlayout_swiperefreshlayout.version not protected by signature. Unauthorized modifications to this JAR entry will not be detected. Delete or move the entry outside of META-INF/.
+WARNING: META-INF/androidx.versionedparcelable_versionedparcelable.version not protected by signature. Unauthorized modifications to this JAR entry will not be detected. Delete or move the entry outside of META-INF/.
+WARNING: META-INF/androidx.viewpager_viewpager.version not protected by signature. Unauthorized modifications to this JAR entry will not be detected. Delete or move the entry outside of META-INF/.
+WARNING: META-INF/maven/com.google.guava/listenablefuture/pom.properties not protected by signature. Unauthorized modifications to this JAR entry will not be detected. Delete or move the entry outside of META-INF/.
+WARNING: META-INF/maven/com.google.guava/listenablefuture/pom.xml not protected by signature. Unauthorized modifications to this JAR entry will not be detected. Delete or move the entry outside of META-INF/.
+WARNING: META-INF/proguard/androidx-annotations.pro not protected by signature. Unauthorized modifications to this JAR entry will not be detected. Delete or move the entry outside of META-INF/.
+
+==================== extracted_super/product/app/WearMms/WearMms.apk
+rc=0 apk_sha256=4e2772b3330526346f45ee89b9a5ca91fd322b15378aa99d7027cfe82f311935 bytes=3306049
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/product/app/WearMusic/WearMusic.apk
+rc=0 apk_sha256=97ae02f6f83b79c9672f6b756f881df6464a8cc8d7e6b0c09cdd20f135f9a208 bytes=5899791
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/product/app/WearRecorder/WearRecorder.apk
+rc=0 apk_sha256=8cbc596812e4c39527388a7c8c4b5f6f71d6de0885b96c6184521e7108fe6a8a bytes=3690129
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/product/app/WearReliableTest/WearReliableTest.apk
+rc=0 apk_sha256=dec281a8ac928cc69a9930c840767e9e93504ae554a8fa006591608e2afad3d4 bytes=13997525
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/product/app/WearScreenRecord/WearScreenRecord.apk
+rc=0 apk_sha256=ead277023eab8ac10d81867d505954723ba3bb199483c05dcfa868e20083ae54 bytes=7788206
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/product/app/WearSdkUart/WearSdkUart.apk
+rc=0 apk_sha256=50a405e0258e3b87829345468e414cd00e0b2e885ac31b7a84b56cce733d6ca4 bytes=3882167
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/product/app/WearSleepUart/WearSleepUart.apk
+rc=0 apk_sha256=c29ea8dd02a3c167d1f0490334f03f0cb1189f7f1eba1f88b1a4b155c1042a7e bytes=4396687
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/product/app/WearSpoUart/WearSpoUart.apk
+rc=0 apk_sha256=7e73b2ce152503007bd79ea72967cc0f71f54a927b3cd38fc9dc8e2a54ac20ee bytes=9537511
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/product/app/WearSyncContact/WearSyncContact.apk
+rc=0 apk_sha256=470971d8e872d8b59d66326ece7d7cdb00184be3b4011f364e103a3e808cdc06 bytes=1703839
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/product/app/WearSystemTool/WearSystemTool.apk
+rc=0 apk_sha256=ee0d1af1dbaedd8f49ad7655a241c947740a2874d8618615dea3120e2cce1313 bytes=2873531
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/product/app/WearThirdPartAppAdapter/WearThirdPartAppAdapter.apk
+rc=0 apk_sha256=2773c3a44e53ca6dde24159374fe34b66264e93508d9525f7349e7908db8ab58 bytes=2124193
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/product/app/WearWeather/WearWeather.apk
+rc=0 apk_sha256=8273764b3601182cd573a8fa61f0bfe8013aa1cc94a80b0b516fe9195177759b bytes=10807771
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/product/app/webview/webview.apk
+rc=0 apk_sha256=0bb949cd5613ad40b29ec2e8248050e8d15055a2d6e3717f3a1c3bc75f759f09 bytes=133486789
+Verifies
+Verified using v1 scheme (JAR signing): true
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: a40da80a59d170caa950cf15c18c454d47a39b26989d8b640ecd745ba71bf5dc
+Signer #1 certificate SHA-1 digest: 61ed377e85d386a8dfee6b864bd85b0bfaa5af81
+Signer #1 certificate MD5 digest: e89b158e4bcf988ebd09eb83f5378e87
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: ef57b690165cb561b5026922c00d2d6574e8b184fa7d161e076f06e06e6d35db
+Signer #1 public key SHA-1 digest: 0c2440c055c753a8f0493b4e602d3ea0096b1023
+Signer #1 public key MD5 digest: 452f8cfe026b30a8a3e99a6074e5f285
+
+==================== extracted_super/product/overlay/GmsConfigOverlay.apk
+rc=0 apk_sha256=2fd9442ef3a61f1f947ad9c7d4f80a4e6ded2f34c48669e87a3e1e06484eb15b bytes=20911
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/product/overlay/GmsGoogleDocumentsUIOverlay.apk
+rc=0 apk_sha256=8dc0c7ea5a2a20116bac74d6740152c9a53973a4a5fb6ca43723bf3fd2602f40 bytes=12638
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: a40da80a59d170caa950cf15c18c454d47a39b26989d8b640ecd745ba71bf5dc
+Signer #1 certificate SHA-1 digest: 61ed377e85d386a8dfee6b864bd85b0bfaa5af81
+Signer #1 certificate MD5 digest: e89b158e4bcf988ebd09eb83f5378e87
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: ef57b690165cb561b5026922c00d2d6574e8b184fa7d161e076f06e06e6d35db
+Signer #1 public key SHA-1 digest: 0c2440c055c753a8f0493b4e602d3ea0096b1023
+Signer #1 public key MD5 digest: 452f8cfe026b30a8a3e99a6074e5f285
+
+==================== extracted_super/product/overlay/GmsGsaConfigOverlay.apk
+rc=0 apk_sha256=ccaedabdf606e7ac3bd40dd40575a7b2646ad8d172c7cf7c29df595f9830905f bytes=12638
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/product/overlay/GoogleExtServicesConfigOverlay.apk
+rc=0 apk_sha256=2816fd546b5b26de0f91cb9e905fb4dbf0091e1f8be4c317688f1122b8c6cef3 bytes=12638
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/product/overlay/HomeThemeDM101/HomeThemeDM101.apk
+rc=0 apk_sha256=fb779901e6921db330d75e7ecef0b8e473a92faf11e9b91612f576c1cc840dfa bytes=2496722
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: a40da80a59d170caa950cf15c18c454d47a39b26989d8b640ecd745ba71bf5dc
+Signer #1 certificate SHA-1 digest: 61ed377e85d386a8dfee6b864bd85b0bfaa5af81
+Signer #1 certificate MD5 digest: e89b158e4bcf988ebd09eb83f5378e87
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: ef57b690165cb561b5026922c00d2d6574e8b184fa7d161e076f06e06e6d35db
+Signer #1 public key SHA-1 digest: 0c2440c055c753a8f0493b4e602d3ea0096b1023
+Signer #1 public key MD5 digest: 452f8cfe026b30a8a3e99a6074e5f285
+
+==================== extracted_super/product/overlay/SdkDM101/SdkDM101.apk
+rc=0 apk_sha256=43d3ce876e282eaabb4b0fad68dc68c22f62ac530a8595f6ec427cdd169f7871 bytes=94913
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: a40da80a59d170caa950cf15c18c454d47a39b26989d8b640ecd745ba71bf5dc
+Signer #1 certificate SHA-1 digest: 61ed377e85d386a8dfee6b864bd85b0bfaa5af81
+Signer #1 certificate MD5 digest: e89b158e4bcf988ebd09eb83f5378e87
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: ef57b690165cb561b5026922c00d2d6574e8b184fa7d161e076f06e06e6d35db
+Signer #1 public key SHA-1 digest: 0c2440c055c753a8f0493b4e602d3ea0096b1023
+Signer #1 public key MD5 digest: 452f8cfe026b30a8a3e99a6074e5f285
+
+==================== extracted_super/product/overlay/WearSdkIconOverlay/WearSdkIconOverlay.apk
+rc=0 apk_sha256=fb704f0393756a0ecec07c9d68a148d59de5bd9148e1a3b1640185f99d37bbe6 bytes=74518
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: a40da80a59d170caa950cf15c18c454d47a39b26989d8b640ecd745ba71bf5dc
+Signer #1 certificate SHA-1 digest: 61ed377e85d386a8dfee6b864bd85b0bfaa5af81
+Signer #1 certificate MD5 digest: e89b158e4bcf988ebd09eb83f5378e87
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: ef57b690165cb561b5026922c00d2d6574e8b184fa7d161e076f06e06e6d35db
+Signer #1 public key SHA-1 digest: 0c2440c055c753a8f0493b4e602d3ea0096b1023
+Signer #1 public key MD5 digest: 452f8cfe026b30a8a3e99a6074e5f285
+
+==================== extracted_super/product/overlay/WearSdkIconOverlay_Wiiwear/WearSdkIconOverlay_Wiiwear.apk
+rc=0 apk_sha256=36073b6121b73456352d6d24f1c1fb6156801f542bfb8a9108472778c9c97d7a bytes=74518
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: a40da80a59d170caa950cf15c18c454d47a39b26989d8b640ecd745ba71bf5dc
+Signer #1 certificate SHA-1 digest: 61ed377e85d386a8dfee6b864bd85b0bfaa5af81
+Signer #1 certificate MD5 digest: e89b158e4bcf988ebd09eb83f5378e87
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: ef57b690165cb561b5026922c00d2d6574e8b184fa7d161e076f06e06e6d35db
+Signer #1 public key SHA-1 digest: 0c2440c055c753a8f0493b4e602d3ea0096b1023
+Signer #1 public key MD5 digest: 452f8cfe026b30a8a3e99a6074e5f285
+
+==================== extracted_super/product/overlay/framework-res__auto_generated_rro_product.apk
+rc=0 apk_sha256=3584fc13b49a809f040e23797ce0d2fd98c26a8ae252c0bb1180bf2ad7554090 bytes=115109
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/product/priv-app/AdupsFota/AdupsFota.apk
+rc=0 apk_sha256=619790f00d84e2993ceca569c946e7dc0ba9e347e12ec32c2d18cf1ca5abbcba bytes=7367820
+Verifies
+Verified using v1 scheme (JAR signing): true
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/product/priv-app/CarrierServices/CarrierServices.apk
+rc=1 apk_sha256=5704c9152cf97c93360f4b9095c9ad22681be7c4fe29cc1604b9c4180a82345f bytes=7936509
+[stderr]
+DOES NOT VERIFY
+ERROR: JAR signer CERT.RSA: JAR signature META-INF/CERT.SF indicates the APK is signed using APK Signature Scheme v2 but no such signature was found. Signature stripped?
+ERROR: JAR signer CERT.RSA: JAR signature META-INF/CERT.SF indicates the APK is signed using APK Signature Scheme v3 but no such signature was found. Signature stripped?
+
+==================== extracted_super/product/priv-app/ConfigUpdater/ConfigUpdater.apk
+rc=0 apk_sha256=fdd7cd5360da66316bf0e366459ff169788fd078cd022f183adb8943f1b76a24 bytes=5395748
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: f0fd6c5b410f25cb25c3b53346c8972fae30f8ee7411df910480ad6b2d60db83
+Signer #1 certificate SHA-1 digest: 38918a453d07199354f8b19af05ec6562ced5788
+Signer #1 certificate MD5 digest: cde9f6208d672b54b1dacc0b7029f5eb
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 2b06490d2d24305c6a90dbf74cc42f50183d207d572f8079e5d92fb2c2a0cda1
+Signer #1 public key SHA-1 digest: b2da9ef7ec0f4474117fb0cba4dca3b795c0eab7
+Signer #1 public key MD5 digest: a90ce510a96aa09bee6bf8d9da9b258b
+
+==================== extracted_super/product/priv-app/GmsCore/GmsCore.apk
+rc=0 apk_sha256=036eb447224633c1101e77ad1fb3e6a76e09e105ec46c9dadbf30f9616af1c82 bytes=139766888
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: true
+Number of signers: 1
+Signer #1 certificate DN: CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: f0fd6c5b410f25cb25c3b53346c8972fae30f8ee7411df910480ad6b2d60db83
+Signer #1 certificate SHA-1 digest: 38918a453d07199354f8b19af05ec6562ced5788
+Signer #1 certificate MD5 digest: cde9f6208d672b54b1dacc0b7029f5eb
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 2b06490d2d24305c6a90dbf74cc42f50183d207d572f8079e5d92fb2c2a0cda1
+Signer #1 public key SHA-1 digest: b2da9ef7ec0f4474117fb0cba4dca3b795c0eab7
+Signer #1 public key MD5 digest: a90ce510a96aa09bee6bf8d9da9b258b
+Source Stamp Signer certificate DN: CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US
+Source Stamp Signer certificate SHA-256 digest: 3257d599a49d2c961a471ca9843f59d341a405884583fc087df4237b733bbd6d
+Source Stamp Signer certificate SHA-1 digest: b1af3a0bf998aeede1a8716a539e5a59da1d86d6
+Source Stamp Signer certificate MD5 digest: 577b8a9fbc7e308321aec6411169d2fb
+Source Stamp Signer key algorithm: RSA
+Source Stamp Signer key size (bits): 4096
+Source Stamp Signer public key SHA-256 digest: 4c53c1d28f2ecceadcb1351603f0b702615b3454b6e30070de759359f241b802
+Source Stamp Signer public key SHA-1 digest: 188b067a9ee881bde55dabe0f8f7ecb320b1a091
+Source Stamp Signer public key MD5 digest: 965afac83f033aa037a54482eb6922d5
+
+==================== extracted_super/product/priv-app/GmsCore/m/independent/AndroidPlatformServices.apk
+rc=1 apk_sha256=8913fc4fb843a959b1debe80296483052825632c78e3595ffc6bb94becfe69f3 bytes=11299778
+[stderr]
+DOES NOT VERIFY
+ERROR: JAR signer CERT.RSA: JAR signature META-INF/CERT.SF indicates the APK is signed using APK Signature Scheme v2 but no such signature was found. Signature stripped?
+ERROR: JAR signer CERT.RSA: JAR signature META-INF/CERT.SF indicates the APK is signed using APK Signature Scheme v3 but no such signature was found. Signature stripped?
+
+==================== extracted_super/product/priv-app/GoogleOneTimeInitializer/GoogleOneTimeInitializer.apk
+rc=0 apk_sha256=cfb77adcf99c21acd37da5991e8b29da6001fdfddd4aec344e44567c8f3eb162 bytes=163696
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: f0fd6c5b410f25cb25c3b53346c8972fae30f8ee7411df910480ad6b2d60db83
+Signer #1 certificate SHA-1 digest: 38918a453d07199354f8b19af05ec6562ced5788
+Signer #1 certificate MD5 digest: cde9f6208d672b54b1dacc0b7029f5eb
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 2b06490d2d24305c6a90dbf74cc42f50183d207d572f8079e5d92fb2c2a0cda1
+Signer #1 public key SHA-1 digest: b2da9ef7ec0f4474117fb0cba4dca3b795c0eab7
+Signer #1 public key MD5 digest: a90ce510a96aa09bee6bf8d9da9b258b
+
+==================== extracted_super/product/priv-app/GoogleServicesFramework/GoogleServicesFramework.apk
+rc=0 apk_sha256=9d3dbd5fdb1e483e4035cdb8c52f132a1c5fc2348780e364093ce19c36ce33ae bytes=4296499
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: f0fd6c5b410f25cb25c3b53346c8972fae30f8ee7411df910480ad6b2d60db83
+Signer #1 certificate SHA-1 digest: 38918a453d07199354f8b19af05ec6562ced5788
+Signer #1 certificate MD5 digest: cde9f6208d672b54b1dacc0b7029f5eb
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 2b06490d2d24305c6a90dbf74cc42f50183d207d572f8079e5d92fb2c2a0cda1
+Signer #1 public key SHA-1 digest: b2da9ef7ec0f4474117fb0cba4dca3b795c0eab7
+Signer #1 public key MD5 digest: a90ce510a96aa09bee6bf8d9da9b258b
+
+==================== extracted_super/product/priv-app/MtkCarrierConfig/MtkCarrierConfig.apk
+rc=0 apk_sha256=ddecc2bc588161562374cbd88321e386f5ed0bf0bef9f37e24a3877ad96e935a bytes=258566
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/product/priv-app/Omacp/Omacp.apk
+rc=0 apk_sha256=18bfb73aba3ae670848120fdda434aeff97302a886038fd68be239b047464a25 bytes=553444
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/product/priv-app/Phonesky/Phonesky.apk
+rc=1 apk_sha256=89ed54e71979266df70d13b523e1d34c9ceee319321dd3400df2a0e258735585 bytes=106363988
+[stderr]
+DOES NOT VERIFY
+ERROR: JAR signer BNDLTOOL.RSA: JAR signature META-INF/BNDLTOOL.SF indicates the APK is signed using APK Signature Scheme v2 but no such signature was found. Signature stripped?
+ERROR: JAR signer BNDLTOOL.RSA: JAR signature META-INF/BNDLTOOL.SF indicates the APK is signed using APK Signature Scheme v3 but no such signature was found. Signature stripped?
+
+==================== extracted_super/product/priv-app/StorageManager/StorageManager.apk
+rc=0 apk_sha256=99c4de74c5f8253fe8c7ce80ac9cf8cd6bc445edd89a2490b2026764e144d705 bytes=5546124
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: a40da80a59d170caa950cf15c18c454d47a39b26989d8b640ecd745ba71bf5dc
+Signer #1 certificate SHA-1 digest: 61ed377e85d386a8dfee6b864bd85b0bfaa5af81
+Signer #1 certificate MD5 digest: e89b158e4bcf988ebd09eb83f5378e87
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: ef57b690165cb561b5026922c00d2d6574e8b184fa7d161e076f06e06e6d35db
+Signer #1 public key SHA-1 digest: 0c2440c055c753a8f0493b4e602d3ea0096b1023
+Signer #1 public key MD5 digest: 452f8cfe026b30a8a3e99a6074e5f285
+
+==================== extracted_super/product/priv-app/Velvet/Velvet.apk
+rc=1 apk_sha256=a60abc8f194ba711c817d72680d16bab022c4f60b46baa06cf02e22d48070028 bytes=190375551
+[stderr]
+DOES NOT VERIFY
+ERROR: JAR signer CERT.RSA: JAR signature META-INF/CERT.SF indicates the APK is signed using APK Signature Scheme v2 but no such signature was found. Signature stripped?
+ERROR: JAR signer CERT.RSA: JAR signature META-INF/CERT.SF indicates the APK is signed using APK Signature Scheme v3 but no such signature was found. Signature stripped?
+
+==================== extracted_super/product/priv-app/WearCommon/WearCommon.apk
+rc=0 apk_sha256=93e7235b7ac8a13c9cf21e5cc17e81fe7d707b2081370c18d965a4084b361b23 bytes=2134345
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/product/priv-app/WearDeviceDeamPix/WearDeviceDeamPix.apk
+rc=0 apk_sha256=c5adad35b18a6c52bd96e1cccb60ad747c58d9143f7b9ec119750e720326e96a bytes=3088919
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/product/priv-app/WearMtkContacts/WearMtkContacts.apk
+rc=0 apk_sha256=1ae858252d565ed8526c80371b47b10c0a7d7cb77c9899494ec728300edf23f7 bytes=10483073
+Verifies
+Verified using v1 scheme (JAR signing): true
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/product/priv-app/WearMtkDialerIncallUi/WearMtkDialerIncallUi.apk
+rc=0 apk_sha256=5c17f7a1540d394b567cbe89db1dd775f4f2bb97c9e857369a779d6b5758cd12 bytes=13467992
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/product/priv-app/WearOOBE/WearOOBE.apk
+rc=0 apk_sha256=a3f59ecebe3938417ce13f674f2311d14cfd439511d758775e69007944d8a86e bytes=3465898
+Verifies
+Verified using v1 scheme (JAR signing): true
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/product/priv-app/WearSettings/WearSettings.apk
+rc=0 apk_sha256=d3e364314a563431015af2e1b7aaad9a7cd2d9dcffdee6e1a612f2add5e35606 bytes=40647473
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/product/priv-app/WearSystemMode/WearSystemMode.apk
+rc=0 apk_sha256=3a566bd7d48129ded656ee5b5f9c885c94f9bf04c40b8b20432332700a0385ed bytes=37533
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/product/priv-app/WearSystemUIWithLegacyRecents/WearSystemUIWithLegacyRecents.apk
+rc=0 apk_sha256=ee7ed40acbc2c39da10ca1afae651acd0faee636b6357dd26e910cc24fcc0730 bytes=17389102
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/system/system/app/AutoDialer/AutoDialer.apk
+rc=0 apk_sha256=6559f551a230122268b614253bb3f64b8c4ccc760328b2864176b6099f1565b9 bytes=78735
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/system/system/app/BatteryWarning/BatteryWarning.apk
+rc=0 apk_sha256=8b2c09992ee16932fc5469164ec0eafdc1a60560d8c30ca8a5b7d718035c93b9 bytes=144381
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/system/system/app/CaptivePortalLogin/CaptivePortalLogin.apk
+rc=0 apk_sha256=57e894b9e6b1b0e854bc35b4e4c2d11c35c66c66c3b94f458175a230503396e0 bytes=339148
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=com.android.networkstack, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: e1dbadce60dc080d15b58a014b0dcf9400e24de23fa00b287a5a982bfebda2ee
+Signer #1 certificate SHA-1 digest: 7c8bdabd21f953a1b18ccbe7b91393d9fdf94830
+Signer #1 certificate MD5 digest: 7b02c2692a3cb6d39c58de176300f45c
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 4096
+Signer #1 public key SHA-256 digest: 7bfcc5541e9f18e3738b1d5fa0b8524d44bac99424cfdcc6594d9386d4daaf15
+Signer #1 public key SHA-1 digest: 8d7d454da836ea9be48efd680114367bc0082aa1
+Signer #1 public key MD5 digest: d26031814b97614101f536914aaf7400
+
+==================== extracted_super/system/system/app/CarrierDefaultApp/CarrierDefaultApp.apk
+rc=0 apk_sha256=01ded41f0d5366a2a3d5370f24b65f26acb4cdc554a8ca660cd1f751335695af bytes=119543
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/system/system/app/DebugLoggerUI/DebugLoggerUI.apk
+rc=0 apk_sha256=1f3341a42f43a991a70afb5025e912e78397703e52509c32f6b1c40767fc852f bytes=627285
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/system/system/app/Gba/Gba.apk
+rc=0 apk_sha256=c0d7fb41cdc7b3479a1e6c6e33dd810bda0e209f0739bcec66040b0aa7bf4d6f bytes=94703
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/system/system/app/GoogleExtShared/GoogleExtShared.apk
+rc=0 apk_sha256=f45132ec0509b60e5e155ecc497b46d91bac14b160bb9f5e0b57cefc9f5d6bc1 bytes=12695
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=extshared, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: d14a5a7cea1e26b88a1ef0731c9bea61d0cf6cf30748af31edd22ec8762702c6
+Signer #1 certificate SHA-1 digest: d6a06039c0213121c631bae619f674005f29d638
+Signer #1 certificate MD5 digest: b1a84453abad40e05ab8c469732ed5ac
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: feca8408b12e4ee267827d8b14051d69c96c58c5fa2dd009113572c042487d94
+Signer #1 public key SHA-1 digest: 9723374e79b7b733022c758bb10d7b09eed1a3c9
+Signer #1 public key MD5 digest: ae8270aabb0374b16d412007bd31de93
+
+==================== extracted_super/system/system/app/KeyChain/KeyChain.apk
+rc=0 apk_sha256=50fc639ab2fdbd1c7862c3fcd880d3ea8051d8457374e1868d3a3d3f1a2be415 bytes=115326
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/system/system/app/LocationEM2/LocationEM2.apk
+rc=0 apk_sha256=2feb11918b8368145ed4505dbda7e9ed26dd1b9626c5a1a417238b48945fa26b bytes=714786
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/system/system/app/PacProcessor/PacProcessor.apk
+rc=0 apk_sha256=518bdaf27540ea893dcaa4ab971ad3856b38ca40c2470ffeeec5796bf317f43e bytes=16798
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/system/system/app/SecureElement/SecureElement.apk
+rc=0 apk_sha256=56919db8e88d395dd45b0acb349394e583dec0389db5469854ce752ba92cc56e bytes=156062
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/system/system/app/SimAppDialog/SimAppDialog.apk
+rc=0 apk_sha256=8d58c4d3b849e4eff31267313d16a5b01eb8bded4a69024aa4c712f39e36dd19 bytes=298516
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/system/system/app/WearBluetooth/WearBluetooth.apk
+rc=0 apk_sha256=328bcd1746cf03032c0b2b8fa7e3523b75dad01c3d25e3d4c004368c4b3db738 bytes=4023020
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/system/system/app/WearCalculator/WearCalculator.apk
+rc=0 apk_sha256=977d85cd90f8cbb581ef3e3196481eec17e18290b1b7510d4d4c3ba716279a1c bytes=9073086
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=miui@xiaomi.com, CN=MIUI, OU=MIUI, O=Xiaomi, L=Beijing, ST=Beijing, C=CN
+Signer #1 certificate SHA-256 digest: d45f076fe23a1a5b7f486e3ff41547a2023dbfe1fe73353b1e48ebdfed72cc6f
+Signer #1 certificate SHA-1 digest: b3d1ce9c2c6403e9685324bcd57f677b13a53174
+Signer #1 certificate MD5 digest: 968ff658471c3572edd73abfc158946f
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: f5db555265105697effc17921c946285188c833980f74d9d239511a14fba808a
+Signer #1 public key SHA-1 digest: e094be247762803a2bbe64cacaffbf600662e76a
+Signer #1 public key MD5 digest: b2b8d08fd8207b8873a7184c8242b590
+
+==================== extracted_super/system/system/app/WearFactoryMode/WearFactoryMode.apk
+rc=0 apk_sha256=e665a687f88d3950ecb7868df1a4bd8d229f55f3efc49a032263e18e6c9a8859 bytes=4059274
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/system/system/app/WearHTMLViewer/WearHTMLViewer.apk
+rc=0 apk_sha256=e21090fffeac9bcab411b6734d2794e9f6126306c4f5fb1ef4f711e4627d6ddf bytes=29151
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: a40da80a59d170caa950cf15c18c454d47a39b26989d8b640ecd745ba71bf5dc
+Signer #1 certificate SHA-1 digest: 61ed377e85d386a8dfee6b864bd85b0bfaa5af81
+Signer #1 certificate MD5 digest: e89b158e4bcf988ebd09eb83f5378e87
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: ef57b690165cb561b5026922c00d2d6574e8b184fa7d161e076f06e06e6d35db
+Signer #1 public key SHA-1 digest: 0c2440c055c753a8f0493b4e602d3ea0096b1023
+Signer #1 public key MD5 digest: 452f8cfe026b30a8a3e99a6074e5f285
+
+==================== extracted_super/system/system/app/WearPinyinIme/WearPinyinIme.apk
+rc=1 apk_sha256=d258e2360c9d12c4711e40ca1ea34e35acc280d9d909b917f4ee6ef8d47458d0 bytes=1549722
+[stderr]
+DOES NOT VERIFY
+ERROR: JAR signer CERT.RSA: JAR signature META-INF/CERT.SF indicates the APK is signed using APK Signature Scheme v2 but no such signature was found. Signature stripped?
+
+==================== extracted_super/system/system/app/WearScreenLock/WearScreenLock.apk
+rc=0 apk_sha256=76f2e56ff3face7e481b6e4b321c9739d60af0d25c64bd862aa4bfda326229c1 bytes=3048349
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/system/system/app/YGPS/YGPS.apk
+rc=0 apk_sha256=6f751f0795ee4d572aa0407a8612897b372de285a14d51dfe5ef4f9f9c183117 bytes=278988
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/system/system/framework/framework-res.apk
+rc=0 apk_sha256=4e8b775892fa4709db817cba30344d140345a93489758420c4f3b919e9e9ba74 bytes=37883706
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/system/system/framework/mediatek-res.apk
+rc=0 apk_sha256=5a114dced71b13d27ce4208885dccb63b840fb4b8d4209047949646d281372cf bytes=2270716
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/system/system/priv-app/DynamicSystemInstallationService/DynamicSystemInstallationService.apk
+rc=0 apk_sha256=084a3794c381590f7b8019dba8234b30f051405eba874f361665944aa44b2a9d bytes=37371
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/system/system/priv-app/ExternalStorageProvider/ExternalStorageProvider.apk
+rc=0 apk_sha256=162e37c2f822d4cd5847647f5be068e96587ba11f523782db31c6b33d28d84ef bytes=53662
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/system/system/priv-app/FusedLocation/FusedLocation.apk
+rc=0 apk_sha256=5a82188c08154bfe853b9b6625ed6cadd3033733f3018073ea582f3ff2b40a6e bytes=33182
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/system/system/priv-app/GoogleExtServicesPrebuilt/GoogleExtServicesPrebuilt.apk
+rc=0 apk_sha256=a4be6d929328fe2cc80412b01f747a7e8ced787e410e23f2d7445aae1acb3136 bytes=115395
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: 184605095be6ca22d055f34efaf01344fd3ab3b5638c30627610eeae8a260b29
+Signer #1 certificate SHA-1 digest: b99dd2248a4882e560503ba1b6cb10efb3808f21
+Signer #1 certificate MD5 digest: 19f24a7df7f27b58374ad3a1d082a356
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 4096
+Signer #1 public key SHA-256 digest: 24f02177cd9bd1eb8bc02e16a538e3e7e7e844620f112d85b0bcbf7f7c3e1231
+Signer #1 public key SHA-1 digest: 6b89e99531fad790ad46a6bb1331b5c1933a5411
+Signer #1 public key MD5 digest: a85ee5a8469ec02e5ec6e0d42590d986
+
+==================== extracted_super/system/system/priv-app/GoogleNetworkPermissionConfig/GoogleNetworkPermissionConfig.apk
+rc=0 apk_sha256=57d99af8f5d6e624874ff119c695fc8cb9c4caacce7d6c6513ef020d49d6691b bytes=45602
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: 5fa42212ad403e22dd6efe75f3f31184051fef744c0b05be5c73edf60bf62c1e
+Signer #1 certificate SHA-1 digest: c6ae382ffb7836e34b4f499d11a41fe0fe003cb8
+Signer #1 certificate MD5 digest: 551004f246c7623f557504c86b824393
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 4096
+Signer #1 public key SHA-256 digest: 0a12fee23e675b72c1b376d9c3be4e000b36161d90e72396d559948d4a249157
+Signer #1 public key SHA-1 digest: 47687700167e0a4e0ef6f645f03c250b1f47a4cb
+Signer #1 public key MD5 digest: 3ab50132e5096b3ebb5b57a3b66f5f99
+
+==================== extracted_super/system/system/priv-app/GoogleNetworkStack/GoogleNetworkStack.apk
+rc=0 apk_sha256=6cbbabdced2e7a2311ad494f5b695a1ec8f5eb047b8e3e8d98ad2f1df9f27c95 bytes=2006288
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: true
+Number of signers: 1
+Signer #1 certificate DN: CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: 5fa42212ad403e22dd6efe75f3f31184051fef744c0b05be5c73edf60bf62c1e
+Signer #1 certificate SHA-1 digest: c6ae382ffb7836e34b4f499d11a41fe0fe003cb8
+Signer #1 certificate MD5 digest: 551004f246c7623f557504c86b824393
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 4096
+Signer #1 public key SHA-256 digest: 0a12fee23e675b72c1b376d9c3be4e000b36161d90e72396d559948d4a249157
+Signer #1 public key SHA-1 digest: 47687700167e0a4e0ef6f645f03c250b1f47a4cb
+Signer #1 public key MD5 digest: 3ab50132e5096b3ebb5b57a3b66f5f99
+Source Stamp Signer certificate DN: CN=Android, OU=Android, O=Google Inc., L=Mountain View, ST=California, C=US
+Source Stamp Signer certificate SHA-256 digest: 3257d599a49d2c961a471ca9843f59d341a405884583fc087df4237b733bbd6d
+Source Stamp Signer certificate SHA-1 digest: b1af3a0bf998aeede1a8716a539e5a59da1d86d6
+Source Stamp Signer certificate MD5 digest: 577b8a9fbc7e308321aec6411169d2fb
+Source Stamp Signer key algorithm: RSA
+Source Stamp Signer key size (bits): 4096
+Source Stamp Signer public key SHA-256 digest: 4c53c1d28f2ecceadcb1351603f0b702615b3454b6e30070de759359f241b802
+Source Stamp Signer public key SHA-1 digest: 188b067a9ee881bde55dabe0f8f7ecb320b1a091
+Source Stamp Signer public key MD5 digest: 965afac83f033aa037a54482eb6922d5
+
+==================== extracted_super/system/system/priv-app/HeilsFaceUnlockDM101/HeilsFaceUnlockDM101.apk
+rc=0 apk_sha256=67657994084c11ab29dfe2b30e0bce8679ebdca5ee7904d5691eb6e828c4372a bytes=103222085
+Verifies
+Verified using v1 scheme (JAR signing): true
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/system/system/priv-app/ImsService/ImsService.apk
+rc=0 apk_sha256=d6f68b64e9495c451df3cdc31f11cf0ccd611a7a0d8578cf74d6e40b796fcbf1 bytes=6524791
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/system/system/priv-app/InputDevices/InputDevices.apk
+rc=0 apk_sha256=a7317389df61fd0e7bebc9957b311f256734eafc8528685bb52a4aa5f8d29e93 bytes=204534
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/system/system/priv-app/LPPeService/LPPeService.apk
+rc=0 apk_sha256=60736b51f6e41d01856abd9ebceb3e6932a4418a5c37a1aa13639710fd1f19c1 bytes=1257508
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/system/system/priv-app/MtkCapCtrl/MtkCapCtrl.apk
+rc=0 apk_sha256=d0f8041c236301e500137158527d698edb2eab48cdaddf37c04abc6708791180 bytes=57758
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/system/system/priv-app/MtkContactsProvider/MtkContactsProvider.apk
+rc=0 apk_sha256=6e475ed024dd729448d8113b91cc6542c9721061c8dfe3f4a9cbefdcb69fc292 bytes=1067481
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: 28bbfe4a7b97e74681dc55c2fbb6ccb8d6c74963733f6af6ae74d8c3a6e879fd
+Signer #1 certificate SHA-1 digest: 5b368cff2da2686996bc95eac190eaa4f5630fe5
+Signer #1 certificate MD5 digest: 5dc8201f7db1ba4b9c8fc44146c5bcc2
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 2b59625f19b7d0d143a69fb7a02d42b151480ddfe60b0572070ac24afca212a0
+Signer #1 public key SHA-1 digest: 7950e559460894d1a4d2d340aec307e09e694b24
+Signer #1 public key MD5 digest: 71cc2aec99a25cb5ace19ff344aa3a46
+
+==================== extracted_super/system/system/priv-app/MtkDownloadProvider/MtkDownloadProvider.apk
+rc=0 apk_sha256=98f3bf0eaa34449ed8681fc7d963a8c9eac0cf11c728224afc58892dc8d0779d bytes=5499815
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: 465983f7791f2abeb43ea2cbdc7f21a8260b72bc08a55c839fc1a43bc741a81e
+Signer #1 certificate SHA-1 digest: b79df4a82e90b57ea76525ab7037ab238a42f5d3
+Signer #1 certificate MD5 digest: 1900bbfba756edd3419022576f3814ff
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 091377d6fd00e4e217b750571d45cbe1a32c7fa74075138fc529fdf162b5416f
+Signer #1 public key SHA-1 digest: 1089ed3e98120f39920711b17c857969a7b6cea7
+Signer #1 public key MD5 digest: 351c600fb6eff769319191988892596f
+
+==================== extracted_super/system/system/priv-app/MtkDownloadProviderUi/MtkDownloadProviderUi.apk
+rc=0 apk_sha256=99fc570104cd27a81d2928e72e62f00dc7f5cbd85141e648250962412832bfe1 bytes=287785
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: 465983f7791f2abeb43ea2cbdc7f21a8260b72bc08a55c839fc1a43bc741a81e
+Signer #1 certificate SHA-1 digest: b79df4a82e90b57ea76525ab7037ab238a42f5d3
+Signer #1 certificate MD5 digest: 1900bbfba756edd3419022576f3814ff
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 091377d6fd00e4e217b750571d45cbe1a32c7fa74075138fc529fdf162b5416f
+Signer #1 public key SHA-1 digest: 1089ed3e98120f39920711b17c857969a7b6cea7
+Signer #1 public key MD5 digest: 351c600fb6eff769319191988892596f
+
+==================== extracted_super/system/system/priv-app/MtkMmsAppService/MtkMmsAppService.apk
+rc=0 apk_sha256=80fb867545484c6be33cf485f0420704161f3d7ea7f1c4ec8ac0de7fb748b685 bytes=311146
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/system/system/priv-app/MtkMmsService/MtkMmsService.apk
+rc=0 apk_sha256=1f24bc686860c3063380ff989c226cfdc4a1f96fc09cd9fad31808ac191bb558 bytes=98786
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/system/system/priv-app/MtkTeleService/MtkTeleService.apk
+rc=0 apk_sha256=5b2d88a17df55f453e5d60d8e87d67260b212237fa6e2c83cb55df431e9b4623 bytes=10318535
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/system/system/priv-app/MtkTelephonyAssist/MtkTelephonyAssist.apk
+rc=0 apk_sha256=17c1aed965c4b325b674a117f7414c7e3de3ec7fdd983f464c0a7bbe0ef3c948 bytes=53662
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/system/system/priv-app/MtkTelephonyProvider/MtkTelephonyProvider.apk
+rc=0 apk_sha256=5658d29625d482ae129fbb6a30185edcfcc3a74e9e43d5f7345c946af1e58fd3 bytes=570583
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/system/system/priv-app/ProxyHandler/ProxyHandler.apk
+rc=0 apk_sha256=aa00b02e3aa4cc881ae4798d46016cc0bcfcf58b5000b000051873a63c3b1335 bytes=24990
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/system/system/priv-app/Shell/Shell.apk
+rc=0 apk_sha256=3238c735b864c724dd9dc7dd682424fbcf68b25fb3853af8563e5f0fc5efa90e bytes=340145
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/system/system/priv-app/StatementService/StatementService.apk
+rc=0 apk_sha256=0720ea8981e77db4dd1dacd066c67a2940881dbef12527636cca74be959cb43e bytes=65950
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: a40da80a59d170caa950cf15c18c454d47a39b26989d8b640ecd745ba71bf5dc
+Signer #1 certificate SHA-1 digest: 61ed377e85d386a8dfee6b864bd85b0bfaa5af81
+Signer #1 certificate MD5 digest: e89b158e4bcf988ebd09eb83f5378e87
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: ef57b690165cb561b5026922c00d2d6574e8b184fa7d161e076f06e06e6d35db
+Signer #1 public key SHA-1 digest: 0c2440c055c753a8f0493b4e602d3ea0096b1023
+Signer #1 public key MD5 digest: 452f8cfe026b30a8a3e99a6074e5f285
+
+==================== extracted_super/system/system/priv-app/UserDictionaryProvider/UserDictionaryProvider.apk
+rc=0 apk_sha256=71191a206a639a0c6532ccb41ed0206168d7495225cd96122a30fed7886c636f bytes=37278
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: 28bbfe4a7b97e74681dc55c2fbb6ccb8d6c74963733f6af6ae74d8c3a6e879fd
+Signer #1 certificate SHA-1 digest: 5b368cff2da2686996bc95eac190eaa4f5630fe5
+Signer #1 certificate MD5 digest: 5dc8201f7db1ba4b9c8fc44146c5bcc2
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 2b59625f19b7d0d143a69fb7a02d42b151480ddfe60b0572070ac24afca212a0
+Signer #1 public key SHA-1 digest: 7950e559460894d1a4d2d340aec307e09e694b24
+Signer #1 public key MD5 digest: 71cc2aec99a25cb5ace19ff344aa3a46
+
+==================== extracted_super/system/system/priv-app/VpnDialogs/VpnDialogs.apk
+rc=0 apk_sha256=d7c6f36877239a5f2e0be7ac3fd605811533159e849d62eb534e8a6f50eab008 bytes=127684
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/system/system/priv-app/WapiCertManager/WapiCertManager.apk
+rc=0 apk_sha256=f97378a514f72f41006ec2e7b91f36248ca1c97e7b6cea38c75cffa6dfd0d2ef bytes=296287
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/system/system/priv-app/WearDocumentsUI/WearDocumentsUI.apk
+rc=0 apk_sha256=af1c94beaf6e71c11c03050e4014e0ade891e8db3f1c6b76733531aae138c848 bytes=4717562
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/system/system/priv-app/WearEngineerMode/WearEngineerMode.apk
+rc=0 apk_sha256=7bfbf82c21beb8f7f1ea917e4b5ff253f0b3265fe7b5880b6a08a121cfa0ef9f bytes=6536845
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/system/system/priv-app/WearMediaProvider/WearMediaProvider.apk
+rc=0 apk_sha256=cf2116de95f09b4e57c9a013646338eabefacaf21e6d52b65ecc92f9b792cc36 bytes=403498
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: 465983f7791f2abeb43ea2cbdc7f21a8260b72bc08a55c839fc1a43bc741a81e
+Signer #1 certificate SHA-1 digest: b79df4a82e90b57ea76525ab7037ab238a42f5d3
+Signer #1 certificate MD5 digest: 1900bbfba756edd3419022576f3814ff
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 091377d6fd00e4e217b750571d45cbe1a32c7fa74075138fc529fdf162b5416f
+Signer #1 public key SHA-1 digest: 1089ed3e98120f39920711b17c857969a7b6cea7
+Signer #1 public key MD5 digest: 351c600fb6eff769319191988892596f
+
+==================== extracted_super/system/system/priv-app/WearMtkMms/WearMtkMms.apk
+rc=0 apk_sha256=602470497765e8d5d97202e730187989039eb6eab1df547a67c30084cc9d2b61 bytes=10887720
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/system/system/priv-app/WearPackageInstaller/WearPackageInstaller.apk
+rc=0 apk_sha256=54483ada2d67310152702cd275d4bcd901274e79f46bb3befce2898d8ce6b4d2 bytes=1658007
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/system/system/priv-app/WearPermissionController/WearPermissionController.apk
+rc=0 apk_sha256=5e7ffe55b362381b444165b13cb980c80edd03cd7876fbf659eded2b9879b034 bytes=5295213
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/system/system/priv-app/WearSettingsProvider/WearSettingsProvider.apk
+rc=0 apk_sha256=ab492c752a8380f96d5dac8cc52ecaf750f1d9da29e44a35f4385322d9a6263b bytes=304073
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/system/system/priv-app/WearTelecom/WearTelecom.apk
+rc=0 apk_sha256=49b04ff8db1ec75cee1917dc764015ed3f2c98dc766d3fb631a0b3df67ca6af8 bytes=6430525
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/vendor/app/SensorHub/SensorHub.apk
+rc=0 apk_sha256=14f5baf0e8433b3f875fcc2f8ea2621d4c0fc376e109bc74ed5c2562515c0eb6 bytes=2209203
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/vendor/operator/app/Stopwatch/Stopwatch.apk
+rc=0 apk_sha256=371a2701e301c3394797a3035144f2fa0e071d3e2236f0fb3feae0fcea08a61f bytes=4762084
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/vendor/overlay/FrameworkResOverlay/FrameworkResOverlay.apk
+rc=0 apk_sha256=590fee7433c84b2a34920fb044610b2e2b10794b0774d1ffb618bbd88d7dc836 bytes=16805
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+
+==================== extracted_super/vendor/overlay/framework-res__auto_generated_rro_vendor.apk
+rc=0 apk_sha256=e047656cae72884d5bd885692c01866ae7d9e3873fbad98674210f7343a85d50 bytes=12638
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: EMAILADDRESS=android@android.com, CN=Android, OU=Android, O=Android, L=Mountain View, ST=California, C=US
+Signer #1 certificate SHA-256 digest: c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+Signer #1 certificate SHA-1 digest: 27196e386b875e76adf700e7ea84e4c6eee33dfa
+Signer #1 certificate MD5 digest: 8ddb342f2da5408402d7568af21e29f9
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 3d3df7dc9bf26e02d4cd76256d41d45e41a4dedebe7feb95c40e3697681be8a7
+Signer #1 public key SHA-1 digest: 06cac910fdbd67398c0bb8e297ef679dea589f61
+Signer #1 public key MD5 digest: f3714d30107c5b7d1e29325669b80e05
+

@@ -1,0 +1,38 @@
+Decoded com.nasa.memory.tool.g constants
+
+Method: cyclic byte XOR from com.nasa.memory.tool.w.b(byte[], byte[]). No APK code executed and no destinations contacted.
+
+g.a = 'http://dcsdk.100ulife.com/sdkbin'
+g.b = 'https://dcsdk.100ulife.com/sdkbin'
+g.c = 'http://dcsdk.100ulife.com/reportcompbin'
+g.d = 'https://dcsdk.100ulife.com/reportcompbin'
+g.e = 'http://dcsdkos.dc16888888.com/sdkbin'
+g.f = 'https://dcsdkos.dc16888888.com/sdkbin'
+g.g = 'http://dcsdkos.dc16888888.com/reportcompbin'
+g.h = 'https://dcsdkos.dc16888888.com/reportcompbin'
+g.i = 'data'
+g.j = 'versionNo'
+g.k = 'url'
+g.l = 'md5'
+g.m = 'channel'
+g.n = 'terminalVersion'
+g.o = 'deviceId'
+g.p = 'packageName'
+g.q = 'mac'
+g.r = 'androidId'
+g.s = 'init'
+g.t = 'showAdvert'
+g.u = 'kill'
+g.v = 'dalvik.system.DexClassLoader'
+g.w = 'loadClass'
+g.x = 'com.sun.galaxy.lib.OceanInit'
+g.y = 'letu'
+g.z = '.jar'
+g.A = '/com/ocean/zoe/letu.jet'
+g.B = 'java.lang.ClassLoader'
+g.C = 'getClassLoader'
+g.D = 'AES'
+g.E = 'DE252F9AC7624D723212E7E70972134D'
+g.F = 'KEY_SHELL_BURY'
+
+Independent smali check: all 32 fields matched decoding from the 64 raw array payloads and their fill-array-data/invoke-static/sput-object associations.

@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+title: "Wiite / C17S ODM Security Research & Upstream Firmware Supply-Chain Disclosure (CISA CASE#550402)"
+message: "If you cite these security findings, forensic disclosures, IOCs, network captures, or verification methodology in advisories, research, or reporting, please cite using the metadata below."
+type: dataset
+authors:
+  - family-names: "Pittman"
+    given-names: "Albert"
+    alias: "beright1976"
+date-released: "2026-12-02"
+repository-code: "https://github.com/Beright1976/wiite-odm-backdoor-research"
+license:
+  - Apache-2.0
+  - CC-BY-4.0
+keywords:
+  - android-security
+  - firmware-forensics
+  - supply-chain-security
+  - coordinated-vulnerability-disclosure
+  - cisa
+  - mediatek
+  - mt6762
+  - mt6765
+  - wiite
+  - adups
+  - selinux
+  - aosp-test-keys
+abstract: >-
+  Full-stack hardware, firmware, framework, application, network, and supply-chain
+  security research on the LOKMAT APPLLP 5 MAX (C17S / WP_C17S_PIX_TFT_D4, MediaTek
+  MT6762V/WB on MT6765 BSP, Android 10), documenting an upstream Wiite-developed
+  malicious-capable ODM control plane, unprovisioned BROM/eFuse security controls,
+  public AOSP platform/OTA signing keys, factory SELinux global permissive init
+  modifications, unauthenticated HTTP remote framework reboot and identity-spoofing
+  infrastructure, privileged dynamic DEX loading, active AdupsFota communications,
+  multi-carrier Verizon/AT&T/KDDI/T-Mobile RSU modem-control infrastructure, and
+  coordinated disclosure under CISA VINCE-NT CASE#550402.

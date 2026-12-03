@@ -1,0 +1,18 @@
+Wiite / C17S ODM Security Research & Coordinated Vulnerability Disclosure (CISA CASE#550402)
+Copyright 2026 Albert Pittman (beright1976)
+
+This security research repository, forensic evidence corpus, and verification tooling
+was authored by Albert Pittman (beright1976).
+
+Attribution Notice (Apache-2.0 Section 4(d) & CC-BY-4.0):
+  - All verification scripts, extraction utilities, and code tooling in this
+    repository (*.py, *.sh) are licensed under the Apache License, Version 2.0
+    (see LICENSE). Any redistribution or derivative work MUST retain this NOTICE
+    file and credit Albert Pittman (beright1976) as the original author.
+  - All security disclosures, forensic dossiers, network/runtime evidence
+    captures, IOC tables, methodology papers, and documentation in this
+    repository are licensed under the Creative Commons Attribution 4.0
+    International License (CC-BY-4.0, see LICENSE-DATA). Any sharing, quotation,
+    advisory, media citation, or adaptation MUST give appropriate credit to
+    Albert Pittman (beright1976), provide a link to this repository and license,
+    and indicate if changes were made.

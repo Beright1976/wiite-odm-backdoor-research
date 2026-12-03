@@ -1,0 +1,255 @@
+# raw aapt2 sharedUserId lines, all APKs in C17S_FACTORY_APK_SIGNATURES.tsv order; generated (UTC) 2026-11-07T16:01:51Z; Android Asset Packaging Tool (aapt) 2.19-debian
+== extracted_super/product/app/FaceUnlockLauncher/FaceUnlockLauncher.apk
+NO_sharedUserId_ATTRIBUTE
+== extracted_super/product/app/GoogleLocationHistory/GoogleLocationHistory.apk
+NO_sharedUserId_ATTRIBUTE
+== extracted_super/product/app/Maps/Maps.apk
+    A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="com.google.android.apps.maps" (Raw: "com.google.android.apps.maps")
+== extracted_super/product/app/ModuleMetadataGooglePrebuilt/ModuleMetadataGooglePrebuilt.apk
+NO_sharedUserId_ATTRIBUTE
+== extracted_super/product/app/WearAgingTest/WearAgingTest.apk
+    A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.system" (Raw: "android.uid.system")
+== extracted_super/product/app/WearAppDialStore/WearAppDialStore.apk
+    A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.system" (Raw: "android.uid.system")
+== extracted_super/product/app/WearAppFreeze/WearAppFreeze.apk
+    A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.system" (Raw: "android.uid.system")
+== extracted_super/product/app/WearBluetoothSettings/WearBluetoothSettings.apk
+NO_sharedUserId_ATTRIBUTE
+== extracted_super/product/app/WearBreath/WearBreath.apk
+    A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.system" (Raw: "android.uid.system")
+== extracted_super/product/app/WearBrowserLightning/WearBrowserLightning.apk
+NO_sharedUserId_ATTRIBUTE
+== extracted_super/product/app/WearCalendar/WearCalendar.apk
+    A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.system" (Raw: "android.uid.system")
+== extracted_super/product/app/WearCamera/WearCamera.apk
+    A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.system" (Raw: "android.uid.system")
+== extracted_super/product/app/WearCleanTaskPro/WearCleanTaskPro.apk
+    A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.system" (Raw: "android.uid.system")
+== extracted_super/product/app/WearClock/WearClock.apk
+    A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.system" (Raw: "android.uid.system")
+== extracted_super/product/app/WearConfig/WearConfig.apk
+    A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.system" (Raw: "android.uid.system")
+== extracted_super/product/app/WearDevicemsg/WearDevicemsg.apk
+    A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.system" (Raw: "android.uid.system")
+== extracted_super/product/app/WearDialerContacts/WearDialerContacts.apk
+    A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.system" (Raw: "android.uid.system")
+== extracted_super/product/app/WearFileManager/WearFileManager.apk
+    A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.system" (Raw: "android.uid.system")
+== extracted_super/product/app/WearFitnessUart/WearFitnessUart.apk
+    A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.system" (Raw: "android.uid.system")
+== extracted_super/product/app/WearGallerySquare/WearGallerySquare.apk
+    A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.system" (Raw: "android.uid.system")
+== extracted_super/product/app/WearHealthStepUart/WearHealthStepUart.apk
+    A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.system" (Raw: "android.uid.system")
+== extracted_super/product/app/WearHeartRateUart/WearHeartRateUart.apk
+    A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.system" (Raw: "android.uid.system")
+== extracted_super/product/app/WearHomeSettings/WearHomeSettings.apk
+    A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.system" (Raw: "android.uid.system")
+== extracted_super/product/app/WearHomeSportDM101/WearHomeSportDM101.apk
+    A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.system" (Raw: "android.uid.system")
+== extracted_super/product/app/WearInChargingUi/WearInChargingUi.apk
+    A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.system" (Raw: "android.uid.system")
+== extracted_super/product/app/WearLanguageSettings/WearLanguageSettings.apk
+    A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.system" (Raw: "android.uid.system")
+== extracted_super/product/app/WearLatinIME/WearLatinIME.apk
+NO_sharedUserId_ATTRIBUTE
+== extracted_super/product/app/WearMms/WearMms.apk
+    A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.system" (Raw: "android.uid.system")
+== extracted_super/product/app/WearMusic/WearMusic.apk
+    A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.system" (Raw: "android.uid.system")
+== extracted_super/product/app/WearRecorder/WearRecorder.apk
+    A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.system" (Raw: "android.uid.system")
+== extracted_super/product/app/WearReliableTest/WearReliableTest.apk
+    A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.system" (Raw: "android.uid.system")
+== extracted_super/product/app/WearScreenRecord/WearScreenRecord.apk
+    A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.system" (Raw: "android.uid.system")
+== extracted_super/product/app/WearSdkUart/WearSdkUart.apk
+    A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.system" (Raw: "android.uid.system")
+== extracted_super/product/app/WearSleepUart/WearSleepUart.apk
+    A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.system" (Raw: "android.uid.system")
+== extracted_super/product/app/WearSpoUart/WearSpoUart.apk
+    A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.system" (Raw: "android.uid.system")
+== extracted_super/product/app/WearSyncContact/WearSyncContact.apk
+    A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.system" (Raw: "android.uid.system")
+== extracted_super/product/app/WearSystemTool/WearSystemTool.apk
+NO_sharedUserId_ATTRIBUTE
+== extracted_super/product/app/WearThirdPartAppAdapter/WearThirdPartAppAdapter.apk
+    A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.system" (Raw: "android.uid.system")
+== extracted_super/product/app/WearWeather/WearWeather.apk
+    A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.system" (Raw: "android.uid.system")
+== extracted_super/product/app/webview/webview.apk
+NO_sharedUserId_ATTRIBUTE
+== extracted_super/product/overlay/GmsConfigOverlay.apk
+NO_sharedUserId_ATTRIBUTE
+== extracted_super/product/overlay/GmsGoogleDocumentsUIOverlay.apk
+NO_sharedUserId_ATTRIBUTE
+== extracted_super/product/overlay/GmsGsaConfigOverlay.apk
+NO_sharedUserId_ATTRIBUTE
+== extracted_super/product/overlay/GoogleExtServicesConfigOverlay.apk
+NO_sharedUserId_ATTRIBUTE
+== extracted_super/product/overlay/HomeThemeDM101/HomeThemeDM101.apk
+NO_sharedUserId_ATTRIBUTE
+== extracted_super/product/overlay/SdkDM101/SdkDM101.apk
+NO_sharedUserId_ATTRIBUTE
+== extracted_super/product/overlay/WearSdkIconOverlay/WearSdkIconOverlay.apk
+NO_sharedUserId_ATTRIBUTE
+== extracted_super/product/overlay/WearSdkIconOverlay_Wiiwear/WearSdkIconOverlay_Wiiwear.apk
+NO_sharedUserId_ATTRIBUTE
+== extracted_super/product/overlay/framework-res__auto_generated_rro_product.apk
+NO_sharedUserId_ATTRIBUTE
+== extracted_super/product/priv-app/AdupsFota/AdupsFota.apk
+NO_sharedUserId_ATTRIBUTE
+== extracted_super/product/priv-app/CarrierServices/CarrierServices.apk
+NO_sharedUserId_ATTRIBUTE
+== extracted_super/product/priv-app/ConfigUpdater/ConfigUpdater.apk
+NO_sharedUserId_ATTRIBUTE
+== extracted_super/product/priv-app/GmsCore/GmsCore.apk
+      A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="com.google.uid.shared" (Raw: "com.google.uid.shared")
+== extracted_super/product/priv-app/GmsCore/m/independent/AndroidPlatformServices.apk
+NO_sharedUserId_ATTRIBUTE
+== extracted_super/product/priv-app/GoogleOneTimeInitializer/GoogleOneTimeInitializer.apk
+NO_sharedUserId_ATTRIBUTE
+== extracted_super/product/priv-app/GoogleServicesFramework/GoogleServicesFramework.apk
+    A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="com.google.uid.shared" (Raw: "com.google.uid.shared")
+== extracted_super/product/priv-app/MtkCarrierConfig/MtkCarrierConfig.apk
+NO_sharedUserId_ATTRIBUTE
+== extracted_super/product/priv-app/Omacp/Omacp.apk
+    A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.system" (Raw: "android.uid.system")
+== extracted_super/product/priv-app/Phonesky/Phonesky.apk
+NO_sharedUserId_ATTRIBUTE
+== extracted_super/product/priv-app/StorageManager/StorageManager.apk
+NO_sharedUserId_ATTRIBUTE
+== extracted_super/product/priv-app/Velvet/Velvet.apk
+NO_sharedUserId_ATTRIBUTE
+== extracted_super/product/priv-app/WearCommon/WearCommon.apk
+    A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.system" (Raw: "android.uid.system")
+== extracted_super/product/priv-app/WearDeviceDeamPix/WearDeviceDeamPix.apk
+    A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.system" (Raw: "android.uid.system")
+== extracted_super/product/priv-app/WearMtkContacts/WearMtkContacts.apk
+NO_sharedUserId_ATTRIBUTE
+== extracted_super/product/priv-app/WearMtkDialerIncallUi/WearMtkDialerIncallUi.apk
+NO_sharedUserId_ATTRIBUTE
+== extracted_super/product/priv-app/WearOOBE/WearOOBE.apk
+    A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.system" (Raw: "android.uid.system")
+== extracted_super/product/priv-app/WearSettings/WearSettings.apk
+      A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.system" (Raw: "android.uid.system")
+== extracted_super/product/priv-app/WearSystemMode/WearSystemMode.apk
+    A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.system" (Raw: "android.uid.system")
+== extracted_super/product/priv-app/WearSystemUIWithLegacyRecents/WearSystemUIWithLegacyRecents.apk
+      A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.systemui" (Raw: "android.uid.systemui")
+== extracted_super/system/system/app/AutoDialer/AutoDialer.apk
+    A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.phone" (Raw: "android.uid.phone")
+== extracted_super/system/system/app/BatteryWarning/BatteryWarning.apk
+    A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.system" (Raw: "android.uid.system")
+== extracted_super/system/system/app/CaptivePortalLogin/CaptivePortalLogin.apk
+NO_sharedUserId_ATTRIBUTE
+== extracted_super/system/system/app/CarrierDefaultApp/CarrierDefaultApp.apk
+NO_sharedUserId_ATTRIBUTE
+== extracted_super/system/system/app/DebugLoggerUI/DebugLoggerUI.apk
+NO_sharedUserId_ATTRIBUTE
+== extracted_super/system/system/app/Gba/Gba.apk
+    A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.phone" (Raw: "android.uid.phone")
+== extracted_super/system/system/app/GoogleExtShared/GoogleExtShared.apk
+NO_sharedUserId_ATTRIBUTE
+== extracted_super/system/system/app/KeyChain/KeyChain.apk
+    A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.system" (Raw: "android.uid.system")
+== extracted_super/system/system/app/LocationEM2/LocationEM2.apk
+NO_sharedUserId_ATTRIBUTE
+== extracted_super/system/system/app/PacProcessor/PacProcessor.apk
+NO_sharedUserId_ATTRIBUTE
+== extracted_super/system/system/app/SecureElement/SecureElement.apk
+    A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.se" (Raw: "android.uid.se")
+== extracted_super/system/system/app/SimAppDialog/SimAppDialog.apk
+NO_sharedUserId_ATTRIBUTE
+== extracted_super/system/system/app/WearBluetooth/WearBluetooth.apk
+    A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.bluetooth" (Raw: "android.uid.bluetooth")
+== extracted_super/system/system/app/WearCalculator/WearCalculator.apk
+NO_sharedUserId_ATTRIBUTE
+== extracted_super/system/system/app/WearFactoryMode/WearFactoryMode.apk
+    A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.system" (Raw: "android.uid.system")
+== extracted_super/system/system/app/WearHTMLViewer/WearHTMLViewer.apk
+NO_sharedUserId_ATTRIBUTE
+== extracted_super/system/system/app/WearPinyinIme/WearPinyinIme.apk
+NO_sharedUserId_ATTRIBUTE
+== extracted_super/system/system/app/WearScreenLock/WearScreenLock.apk
+    A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.system" (Raw: "android.uid.system")
+== extracted_super/system/system/app/YGPS/YGPS.apk
+NO_sharedUserId_ATTRIBUTE
+== extracted_super/system/system/framework/framework-res.apk
+    A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.system" (Raw: "android.uid.system")
+== extracted_super/system/system/framework/mediatek-res.apk
+    A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.system" (Raw: "android.uid.system")
+== extracted_super/system/system/priv-app/DynamicSystemInstallationService/DynamicSystemInstallationService.apk
+    A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.system" (Raw: "android.uid.system")
+== extracted_super/system/system/priv-app/ExternalStorageProvider/ExternalStorageProvider.apk
+NO_sharedUserId_ATTRIBUTE
+== extracted_super/system/system/priv-app/FusedLocation/FusedLocation.apk
+    A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.system" (Raw: "android.uid.system")
+== extracted_super/system/system/priv-app/GoogleExtServicesPrebuilt/GoogleExtServicesPrebuilt.apk
+NO_sharedUserId_ATTRIBUTE
+== extracted_super/system/system/priv-app/GoogleNetworkPermissionConfig/GoogleNetworkPermissionConfig.apk
+    A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.networkstack" (Raw: "android.uid.networkstack")
+== extracted_super/system/system/priv-app/GoogleNetworkStack/GoogleNetworkStack.apk
+    A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.networkstack" (Raw: "android.uid.networkstack")
+== extracted_super/system/system/priv-app/HeilsFaceUnlockDM101/HeilsFaceUnlockDM101.apk
+NO_sharedUserId_ATTRIBUTE
+== extracted_super/system/system/priv-app/ImsService/ImsService.apk
+      A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.phone" (Raw: "android.uid.phone")
+== extracted_super/system/system/priv-app/InputDevices/InputDevices.apk
+    A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.system" (Raw: "android.uid.system")
+== extracted_super/system/system/priv-app/LPPeService/LPPeService.apk
+    A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.system" (Raw: "android.uid.system")
+== extracted_super/system/system/priv-app/MtkCapCtrl/MtkCapCtrl.apk
+      A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.phone" (Raw: "android.uid.phone")
+== extracted_super/system/system/priv-app/MtkContactsProvider/MtkContactsProvider.apk
+    A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.shared" (Raw: "android.uid.shared")
+== extracted_super/system/system/priv-app/MtkDownloadProvider/MtkDownloadProvider.apk
+    A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.media" (Raw: "android.media")
+== extracted_super/system/system/priv-app/MtkDownloadProviderUi/MtkDownloadProviderUi.apk
+    A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.media" (Raw: "android.media")
+== extracted_super/system/system/priv-app/MtkMmsAppService/MtkMmsAppService.apk
+    A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.phone" (Raw: "android.uid.phone")
+== extracted_super/system/system/priv-app/MtkMmsService/MtkMmsService.apk
+      A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.phone" (Raw: "android.uid.phone")
+== extracted_super/system/system/priv-app/MtkTeleService/MtkTeleService.apk
+      A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.phone" (Raw: "android.uid.phone")
+== extracted_super/system/system/priv-app/MtkTelephonyAssist/MtkTelephonyAssist.apk
+      A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.phone" (Raw: "android.uid.phone")
+== extracted_super/system/system/priv-app/MtkTelephonyProvider/MtkTelephonyProvider.apk
+    A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.phone" (Raw: "android.uid.phone")
+== extracted_super/system/system/priv-app/ProxyHandler/ProxyHandler.apk
+NO_sharedUserId_ATTRIBUTE
+== extracted_super/system/system/priv-app/Shell/Shell.apk
+    A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.shell" (Raw: "android.uid.shell")
+== extracted_super/system/system/priv-app/StatementService/StatementService.apk
+NO_sharedUserId_ATTRIBUTE
+== extracted_super/system/system/priv-app/UserDictionaryProvider/UserDictionaryProvider.apk
+    A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.shared" (Raw: "android.uid.shared")
+== extracted_super/system/system/priv-app/VpnDialogs/VpnDialogs.apk
+NO_sharedUserId_ATTRIBUTE
+== extracted_super/system/system/priv-app/WapiCertManager/WapiCertManager.apk
+    A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.system" (Raw: "android.uid.system")
+== extracted_super/system/system/priv-app/WearDocumentsUI/WearDocumentsUI.apk
+NO_sharedUserId_ATTRIBUTE
+== extracted_super/system/system/priv-app/WearEngineerMode/WearEngineerMode.apk
+    A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.phone" (Raw: "android.uid.phone")
+== extracted_super/system/system/priv-app/WearMediaProvider/WearMediaProvider.apk
+    A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.media" (Raw: "android.media")
+== extracted_super/system/system/priv-app/WearMtkMms/WearMtkMms.apk
+    A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.mms" (Raw: "android.uid.mms")
+== extracted_super/system/system/priv-app/WearPackageInstaller/WearPackageInstaller.apk
+NO_sharedUserId_ATTRIBUTE
+== extracted_super/system/system/priv-app/WearPermissionController/WearPermissionController.apk
+NO_sharedUserId_ATTRIBUTE
+== extracted_super/system/system/priv-app/WearSettingsProvider/WearSettingsProvider.apk
+    A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.system" (Raw: "android.uid.system")
+== extracted_super/system/system/priv-app/WearTelecom/WearTelecom.apk
+      A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.system" (Raw: "android.uid.system")
+== extracted_super/vendor/app/SensorHub/SensorHub.apk
+NO_sharedUserId_ATTRIBUTE
+== extracted_super/vendor/operator/app/Stopwatch/Stopwatch.apk
+    A: http://schemas.android.com/apk/res/android:sharedUserId(0x0101000b)="android.uid.system" (Raw: "android.uid.system")
+== extracted_super/vendor/overlay/FrameworkResOverlay/FrameworkResOverlay.apk
+NO_sharedUserId_ATTRIBUTE
+== extracted_super/vendor/overlay/framework-res__auto_generated_rro_vendor.apk
+NO_sharedUserId_ATTRIBUTE

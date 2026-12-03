@@ -1,0 +1,6 @@
+# Reproduction check of original report Section 6 step 1 vs corrected match; generated (UTC) 2026-11-07T16:02:17Z
+original pattern  grep -c 'android.uid.system'   -> APKs matched: 52
+corrected pattern grep -c '="android.uid.system"' -> APKs matched: 51
+APKs matched by original pattern but not corrected pattern:
+38d37
+< extracted_super/product/priv-app/WearSystemUIWithLegacyRecents/WearSystemUIWithLegacyRecents.apk

@@ -1,0 +1,25 @@
+# C17S factory-state OTA verification certificates
+# generated (UTC): 2026-11-07T16:01:21Z
+# source: ../extracted_super/system/system/etc/security/otacerts.zip (1089 bytes), copied to 03_otacerts/otacerts.zip (cmp identical)
+
+## A. unzip -l
+Archive:  03_otacerts/otacerts.zip
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+     1675  2008-01-01 00:00   testkey.x509.pem
+---------                     -------
+     1675                     1 file
+
+## B. Byte comparison
+CMP_IDENTICAL PEM: device otacerts testkey.x509.pem == AOSP testkey.x509.pem (1675 bytes)
+CMP_IDENTICAL DER: 1196 bytes
+CMP_IDENTICAL: public key derived from published AOSP testkey.pk8 == public key in device otacerts certificate (292 bytes)
+
+## C. Signature round trip (OTA testkey)
+message: 04_signature_roundtrip/message.txt: CASE#550402 C17S factory-state platform key round-trip test 2026-11-07T16:01:15Z
+signed with: 01_aosp_reference_keys/testkey.pk8 (published AOSP private key) -> 04_signature_roundtrip/message.testkey_pk8.sig (256 bytes)
+verified with: public key from the device's otacerts.zip certificate (03_otacerts/extracted/testkey.cert.public.pem)
+openssl dgst -sha256 -verify result: Verified OK
+
+## D. Open boundary
+This file covers the system-partition otacerts.zip only. Whether the recovery image (../extracted_partitions/recovery.bin) carries its own OTA verification keys, and which, was not examined here: OPEN_BOUNDARY.

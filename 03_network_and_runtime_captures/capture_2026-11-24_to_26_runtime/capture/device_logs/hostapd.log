@@ -1,0 +1,53 @@
+ap0: interface state UNINITIALIZED->COUNTRY_UPDATE
+ap0: interface state COUNTRY_UPDATE->ENABLED
+ap0: AP-ENABLED 
+ap0: STA 2e:aa:20:cd:97:0b IEEE 802.11: authenticated
+ap0: STA 2e:aa:20:cd:97:0b IEEE 802.11: associated (aid 1)
+ap0: AP-STA-CONNECTED 2e:aa:20:cd:97:0b
+ap0: STA 2e:aa:20:cd:97:0b RADIUS: starting accounting session 7BD8C0179F0CA790
+ap0: STA 2e:aa:20:cd:97:0b WPA: pairwise key handshake completed (RSN)
+ap0: EAPOL-4WAY-HS-COMPLETED 2e:aa:20:cd:97:0b
+ap0: AP-STA-DISCONNECTED 2e:aa:20:cd:97:0b
+ap0: STA 2e:aa:20:cd:97:0b IEEE 802.11: authenticated
+ap0: STA 2e:aa:20:cd:97:0b IEEE 802.11: associated (aid 1)
+ap0: AP-STA-CONNECTED 2e:aa:20:cd:97:0b
+ap0: STA 2e:aa:20:cd:97:0b RADIUS: starting accounting session 4E1345EBB43DED0E
+ap0: STA 2e:aa:20:cd:97:0b WPA: pairwise key handshake completed (RSN)
+ap0: EAPOL-4WAY-HS-COMPLETED 2e:aa:20:cd:97:0b
+ap0: AP-STA-DISCONNECTED 2e:aa:20:cd:97:0b
+ap0: STA 2e:aa:20:cd:97:0b IEEE 802.11: authenticated
+ap0: STA 2e:aa:20:cd:97:0b IEEE 802.11: associated (aid 1)
+ap0: AP-STA-CONNECTED 2e:aa:20:cd:97:0b
+ap0: STA 2e:aa:20:cd:97:0b RADIUS: starting accounting session 4E1345EBB43DED0E
+ap0: STA 2e:aa:20:cd:97:0b WPA: pairwise key handshake completed (RSN)
+ap0: EAPOL-4WAY-HS-COMPLETED 2e:aa:20:cd:97:0b
+ap0: STA 2e:aa:20:cd:97:0b WPA: group key handshake completed (RSN)
+ap0: AP-STA-DISCONNECTED 2e:aa:20:cd:97:0b
+ap0: STA 2e:aa:20:cd:97:0b IEEE 802.11: authenticated
+ap0: STA 2e:aa:20:cd:97:0b IEEE 802.11: associated (aid 1)
+ap0: AP-STA-CONNECTED 2e:aa:20:cd:97:0b
+ap0: STA 2e:aa:20:cd:97:0b RADIUS: starting accounting session 8F901400CA034E94
+ap0: STA 2e:aa:20:cd:97:0b WPA: pairwise key handshake completed (RSN)
+ap0: EAPOL-4WAY-HS-COMPLETED 2e:aa:20:cd:97:0b
+ap0: AP-STA-DISCONNECTED 2e:aa:20:cd:97:0b
+ap0: STA 2e:aa:20:cd:97:0b IEEE 802.11: authenticated
+ap0: STA 2e:aa:20:cd:97:0b IEEE 802.11: associated (aid 1)
+ap0: AP-STA-CONNECTED 2e:aa:20:cd:97:0b
+ap0: STA 2e:aa:20:cd:97:0b RADIUS: starting accounting session 2A0077080CCD9376
+ap0: STA 2e:aa:20:cd:97:0b WPA: pairwise key handshake completed (RSN)
+ap0: EAPOL-4WAY-HS-COMPLETED 2e:aa:20:cd:97:0b
+ap0: AP-STA-DISCONNECTED 2e:aa:20:cd:97:0b
+ap0: STA 2e:aa:20:cd:97:0b IEEE 802.11: authenticated
+ap0: STA 2e:aa:20:cd:97:0b IEEE 802.11: associated (aid 1)
+ap0: AP-STA-CONNECTED 2e:aa:20:cd:97:0b
+ap0: STA 2e:aa:20:cd:97:0b RADIUS: starting accounting session B3EC1F1853BFCBF7
+ap0: STA 2e:aa:20:cd:97:0b WPA: pairwise key handshake completed (RSN)
+ap0: EAPOL-4WAY-HS-COMPLETED 2e:aa:20:cd:97:0b
+ap0: AP-STA-DISCONNECTED 2e:aa:20:cd:97:0b
+ap0: STA 2e:aa:20:cd:97:0b IEEE 802.11: authenticated
+ap0: STA 2e:aa:20:cd:97:0b IEEE 802.11: associated (aid 1)
+ap0: AP-STA-CONNECTED 2e:aa:20:cd:97:0b
+ap0: STA 2e:aa:20:cd:97:0b RADIUS: starting accounting session 285A1EFB4504DB30
+ap0: STA 2e:aa:20:cd:97:0b WPA: pairwise key handshake completed (RSN)
+ap0: EAPOL-4WAY-HS-COMPLETED 2e:aa:20:cd:97:0b
+ap0: AP-STA-DISCONNECTED 2e:aa:20:cd:97:0b

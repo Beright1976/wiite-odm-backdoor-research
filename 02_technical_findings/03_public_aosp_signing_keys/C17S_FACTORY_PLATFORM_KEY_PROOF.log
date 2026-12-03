@@ -1,0 +1,152 @@
+# C17S factory-state platform key proof
+# generated (UTC): 2026-11-07T16:00:12Z
+# host: Linux 6.8.0-138-generic x86_64
+# openssl: OpenSSL 3.0.2 15 Mar 2022 (Library: OpenSSL 3.0.2 15 Mar 2022)
+# apksigner --version: 0.9
+# Python 3.10.12
+# source images: ../extracted_super/{system,product,vendor}
+
+## B. AOSP reference key provenance
+downloaded from: https://android.googlesource.com/platform/build/+/refs/heads/main/target/product/security/
+refs/heads/main resolved to commit: 045a3d6a3e359633a14853a5a5e1e4f2a11cbdae
+PINNED_COMMIT_CMP_IDENTICAL platform.x509.pem (1675 bytes)
+PINNED_COMMIT_CMP_IDENTICAL platform.pk8 (1216 bytes)
+PINNED_COMMIT_CMP_IDENTICAL testkey.x509.pem (1675 bytes)
+PINNED_COMMIT_CMP_IDENTICAL testkey.pk8 (1217 bytes)
+
+## C. Byte comparison: certificate extracted from device APK signing block vs AOSP platform.x509.pem (DER)
+extractor: tools/extract_apk_signing_cert.py
+reference: 01_aosp_reference_keys/platform.x509.der (1196 bytes)
+CMP_IDENTICAL 02_device_extracted_certs/AdupsFota.v2.cert0.der (1196 bytes) == AOSP platform certificate
+CMP_IDENTICAL 02_device_extracted_certs/AdupsFota.v3.cert0.der (1196 bytes) == AOSP platform certificate
+CMP_IDENTICAL 02_device_extracted_certs/Stopwatch.v2.cert0.der (1196 bytes) == AOSP platform certificate
+CMP_IDENTICAL 02_device_extracted_certs/WearDevicemsg.v2.cert0.der (1196 bytes) == AOSP platform certificate
+CMP_IDENTICAL 02_device_extracted_certs/WearDevicemsg.v3.cert0.der (1196 bytes) == AOSP platform certificate
+CMP_IDENTICAL 02_device_extracted_certs/framework-res.v2.cert0.der (1196 bytes) == AOSP platform certificate
+CMP_IDENTICAL 02_device_extracted_certs/framework-res.v3.cert0.der (1196 bytes) == AOSP platform certificate
+
+## C2. Byte comparison, all 51 UID-1000 APKs (every v2/v3 signer certificate present)
+n	package	cert_file	bytes	cmp_vs_AOSP_platform
+01	com.wiite.agingtest	01_com.wiite.agingtest.v2.cert0.der	1196	IDENTICAL
+01	com.wiite.agingtest	01_com.wiite.agingtest.v3.cert0.der	1196	IDENTICAL
+02	com.wiite.wiitestore	02_com.wiite.wiitestore.v2.cert0.der	1196	IDENTICAL
+02	com.wiite.wiitestore	02_com.wiite.wiitestore.v3.cert0.der	1196	IDENTICAL
+03	com.wiite.freezeapp	03_com.wiite.freezeapp.v2.cert0.der	1196	IDENTICAL
+03	com.wiite.freezeapp	03_com.wiite.freezeapp.v3.cert0.der	1196	IDENTICAL
+04	com.wiite.breathtraining	04_com.wiite.breathtraining.v2.cert0.der	1196	IDENTICAL
+04	com.wiite.breathtraining	04_com.wiite.breathtraining.v3.cert0.der	1196	IDENTICAL
+05	com.wiite.mycalender	05_com.wiite.mycalender.v2.cert0.der	1196	IDENTICAL
+05	com.wiite.mycalender	05_com.wiite.mycalender.v3.cert0.der	1196	IDENTICAL
+06	com.wiite.camera	06_com.wiite.camera.v2.cert0.der	1196	IDENTICAL
+06	com.wiite.camera	06_com.wiite.camera.v3.cert0.der	1196	IDENTICAL
+07	com.wiite.cleantask	07_com.wiite.cleantask.v2.cert0.der	1196	IDENTICAL
+07	com.wiite.cleantask	07_com.wiite.cleantask.v3.cert0.der	1196	IDENTICAL
+08	com.android.deskclock	08_com.android.deskclock.v2.cert0.der	1196	IDENTICAL
+08	com.android.deskclock	08_com.android.deskclock.v3.cert0.der	1196	IDENTICAL
+09	com.wiite.dev	09_com.wiite.dev.v2.cert0.der	1196	IDENTICAL
+09	com.wiite.dev	09_com.wiite.dev.v3.cert0.der	1196	IDENTICAL
+10	com.wiite.devicemsg	10_com.wiite.devicemsg.v2.cert0.der	1196	IDENTICAL
+10	com.wiite.devicemsg	10_com.wiite.devicemsg.v3.cert0.der	1196	IDENTICAL
+11	com.wiite.dbf.androidp_contacts	11_com.wiite.dbf.androidp_contacts.v2.cert0.der	1196	IDENTICAL
+11	com.wiite.dbf.androidp_contacts	11_com.wiite.dbf.androidp_contacts.v3.cert0.der	1196	IDENTICAL
+12	com.wiite.filemanager	12_com.wiite.filemanager.v2.cert0.der	1196	IDENTICAL
+12	com.wiite.filemanager	12_com.wiite.filemanager.v3.cert0.der	1196	IDENTICAL
+13	com.sprots.wiiteer.fitness	13_com.sprots.wiiteer.fitness.v2.cert0.der	1196	IDENTICAL
+13	com.sprots.wiiteer.fitness	13_com.sprots.wiiteer.fitness.v3.cert0.der	1196	IDENTICAL
+14	com.android.gallery3d	14_com.android.gallery3d.v2.cert0.der	1196	IDENTICAL
+14	com.android.gallery3d	14_com.android.gallery3d.v3.cert0.der	1196	IDENTICAL
+15	com.wiite.wearhealthuart	15_com.wiite.wearhealthuart.v2.cert0.der	1196	IDENTICAL
+15	com.wiite.wearhealthuart	15_com.wiite.wearhealthuart.v3.cert0.der	1196	IDENTICAL
+16	com.wiite.wiite_heartrate	16_com.wiite.wiite_heartrate.v2.cert0.der	1196	IDENTICAL
+16	com.wiite.wiite_heartrate	16_com.wiite.wiite_heartrate.v3.cert0.der	1196	IDENTICAL
+17	com.wiite.dbf.wiitedesktopsettings	17_com.wiite.dbf.wiitedesktopsettings.v2.cert0.der	1196	IDENTICAL
+17	com.wiite.dbf.wiitedesktopsettings	17_com.wiite.dbf.wiitedesktopsettings.v3.cert0.der	1196	IDENTICAL
+18	com.wiite.home	18_com.wiite.home.v2.cert0.der	1196	IDENTICAL
+18	com.wiite.home	18_com.wiite.home.v3.cert0.der	1196	IDENTICAL
+19	com.wiite.power	19_com.wiite.power.v2.cert0.der	1196	IDENTICAL
+19	com.wiite.power	19_com.wiite.power.v3.cert0.der	1196	IDENTICAL
+20	com.wiite.wearlanguagesettings	20_com.wiite.wearlanguagesettings.v2.cert0.der	1196	IDENTICAL
+20	com.wiite.wearlanguagesettings	20_com.wiite.wearlanguagesettings.v3.cert0.der	1196	IDENTICAL
+21	com.wiite.dbf.wiitemms	21_com.wiite.dbf.wiitemms.v2.cert0.der	1196	IDENTICAL
+21	com.wiite.dbf.wiitemms	21_com.wiite.dbf.wiitemms.v3.cert0.der	1196	IDENTICAL
+22	com.android.music	22_com.android.music.v2.cert0.der	1196	IDENTICAL
+22	com.android.music	22_com.android.music.v3.cert0.der	1196	IDENTICAL
+23	com.wiite.wear.dy.recorder	23_com.wiite.wear.dy.recorder.v2.cert0.der	1196	IDENTICAL
+23	com.wiite.wear.dy.recorder	23_com.wiite.wear.dy.recorder.v3.cert0.der	1196	IDENTICAL
+24	com.wiite.reliabletest	24_com.wiite.reliabletest.v2.cert0.der	1196	IDENTICAL
+24	com.wiite.reliabletest	24_com.wiite.reliabletest.v3.cert0.der	1196	IDENTICAL
+25	com.wiite.screenrecorder	25_com.wiite.screenrecorder.v2.cert0.der	1196	IDENTICAL
+25	com.wiite.screenrecorder	25_com.wiite.screenrecorder.v3.cert0.der	1196	IDENTICAL
+26	com.wiite.wearuart	26_com.wiite.wearuart.v2.cert0.der	1196	IDENTICAL
+26	com.wiite.wearuart	26_com.wiite.wearuart.v3.cert0.der	1196	IDENTICAL
+27	com.wiite.wiite_sleep	27_com.wiite.wiite_sleep.v2.cert0.der	1196	IDENTICAL
+27	com.wiite.wiite_sleep	27_com.wiite.wiite_sleep.v3.cert0.der	1196	IDENTICAL
+28	com.wiite.wiite_bloodoxygen	28_com.wiite.wiite_bloodoxygen.v2.cert0.der	1196	IDENTICAL
+28	com.wiite.wiite_bloodoxygen	28_com.wiite.wiite_bloodoxygen.v3.cert0.der	1196	IDENTICAL
+29	com.wiite.bluetoothvcard	29_com.wiite.bluetoothvcard.v2.cert0.der	1196	IDENTICAL
+29	com.wiite.bluetoothvcard	29_com.wiite.bluetoothvcard.v3.cert0.der	1196	IDENTICAL
+30	com.wiite.wearthirdappadater	30_com.wiite.wearthirdappadater.v2.cert0.der	1196	IDENTICAL
+30	com.wiite.wearthirdappadater	30_com.wiite.wearthirdappadater.v3.cert0.der	1196	IDENTICAL
+31	com.android.watchweather	31_com.android.watchweather.v2.cert0.der	1196	IDENTICAL
+31	com.android.watchweather	31_com.android.watchweather.v3.cert0.der	1196	IDENTICAL
+32	com.mediatek.omacp	32_com.mediatek.omacp.v2.cert0.der	1196	IDENTICAL
+32	com.mediatek.omacp	32_com.mediatek.omacp.v3.cert0.der	1196	IDENTICAL
+33	com.wiite.WiiteCommon	33_com.wiite.WiiteCommon.v2.cert0.der	1196	IDENTICAL
+33	com.wiite.WiiteCommon	33_com.wiite.WiiteCommon.v3.cert0.der	1196	IDENTICAL
+34	com.wiite.devicedaemon	34_com.wiite.devicedaemon.v2.cert0.der	1196	IDENTICAL
+34	com.wiite.devicedaemon	34_com.wiite.devicedaemon.v3.cert0.der	1196	IDENTICAL
+35	com.ss.oobe	35_com.ss.oobe.v2.cert0.der	1196	IDENTICAL
+35	com.ss.oobe	35_com.ss.oobe.v3.cert0.der	1196	IDENTICAL
+36	com.android.settings	36_com.android.settings.v2.cert0.der	1196	IDENTICAL
+36	com.android.settings	36_com.android.settings.v3.cert0.der	1196	IDENTICAL
+37	com.wiite.systemmode	37_com.wiite.systemmode.v2.cert0.der	1196	IDENTICAL
+37	com.wiite.systemmode	37_com.wiite.systemmode.v3.cert0.der	1196	IDENTICAL
+38	com.mediatek.batterywarning	38_com.mediatek.batterywarning.v2.cert0.der	1196	IDENTICAL
+38	com.mediatek.batterywarning	38_com.mediatek.batterywarning.v3.cert0.der	1196	IDENTICAL
+39	com.android.keychain	39_com.android.keychain.v2.cert0.der	1196	IDENTICAL
+39	com.android.keychain	39_com.android.keychain.v3.cert0.der	1196	IDENTICAL
+40	com.signal.main	40_com.signal.main.v2.cert0.der	1196	IDENTICAL
+40	com.signal.main	40_com.signal.main.v3.cert0.der	1196	IDENTICAL
+41	fdy.wiitter.com	41_fdy.wiitter.com.v2.cert0.der	1196	IDENTICAL
+41	fdy.wiitter.com	41_fdy.wiitter.com.v3.cert0.der	1196	IDENTICAL
+42	android	42_android.v2.cert0.der	1196	IDENTICAL
+42	android	42_android.v3.cert0.der	1196	IDENTICAL
+43	com.mediatek	43_com.mediatek.v2.cert0.der	1196	IDENTICAL
+43	com.mediatek	43_com.mediatek.v3.cert0.der	1196	IDENTICAL
+44	com.android.dynsystem	44_com.android.dynsystem.v2.cert0.der	1196	IDENTICAL
+44	com.android.dynsystem	44_com.android.dynsystem.v3.cert0.der	1196	IDENTICAL
+45	com.android.location.fused	45_com.android.location.fused.v2.cert0.der	1196	IDENTICAL
+45	com.android.location.fused	45_com.android.location.fused.v3.cert0.der	1196	IDENTICAL
+46	com.android.inputdevices	46_com.android.inputdevices.v2.cert0.der	1196	IDENTICAL
+46	com.android.inputdevices	46_com.android.inputdevices.v3.cert0.der	1196	IDENTICAL
+47	com.mediatek.location.lppe.main	47_com.mediatek.location.lppe.main.v2.cert0.der	1196	IDENTICAL
+47	com.mediatek.location.lppe.main	47_com.mediatek.location.lppe.main.v3.cert0.der	1196	IDENTICAL
+48	com.wapi.wapicertmanager	48_com.wapi.wapicertmanager.v2.cert0.der	1196	IDENTICAL
+48	com.wapi.wapicertmanager	48_com.wapi.wapicertmanager.v3.cert0.der	1196	IDENTICAL
+49	com.android.providers.settings	49_com.android.providers.settings.v2.cert0.der	1196	IDENTICAL
+49	com.android.providers.settings	49_com.android.providers.settings.v3.cert0.der	1196	IDENTICAL
+50	com.android.server.telecom	50_com.android.server.telecom.v2.cert0.der	1196	IDENTICAL
+50	com.android.server.telecom	50_com.android.server.telecom.v3.cert0.der	1196	IDENTICAL
+51	com.wiite.wiite_stopwatch	51_com.wiite.wiite_stopwatch.v2.cert0.der	1196	IDENTICAL
+
+distinct APKs with >=1 extracted cert: 51
+cert files IDENTICAL: 101 of 101
+
+## D. Published private key vs public key in the device's own framework-res.apk certificate
+public key derived from AOSP platform.pk8: 01_aosp_reference_keys/platform.pk8.public.der (292 bytes)
+public key from device framework-res.apk v3 signer cert: 02_device_extracted_certs/framework-res.cert.public.der (292 bytes)
+CMP_IDENTICAL: the published AOSP platform.pk8 is the private key for the certificate that signs the device framework (package android)
+
+## E. Signature round trip (platform)
+message: 04_signature_roundtrip/message.txt (81 bytes): CASE#550402 C17S factory-state platform key round-trip test 2026-11-07T16:01:15Z
+signed with: 01_aosp_reference_keys/platform.pk8 (published AOSP private key) -> 04_signature_roundtrip/message.platform_pk8.sig (256 bytes)
+verified with: public key taken from the device's framework-res.apk certificate (02_device_extracted_certs/framework-res.cert.public.pem)
+openssl dgst -sha256 -verify result: Verified OK
+
+## F. Re-downloaded AOSP certificates vs C17S_FACTORY_AOSP_REFERENCE_KEYS.tsv (SHA-256 of DER, archival marker)
+MATCHES_REFERENCE_TSV platform c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8
+MATCHES_REFERENCE_TSV testkey a40da80a59d170caa950cf15c18c454d47a39b26989d8b640ecd745ba71bf5dc
+MATCHES_REFERENCE_TSV shared 28bbfe4a7b97e74681dc55c2fbb6ccb8d6c74963733f6af6ae74d8c3a6e879fd
+MATCHES_REFERENCE_TSV media 465983f7791f2abeb43ea2cbdc7f21a8260b72bc08a55c839fc1a43bc741a81e
+MATCHES_REFERENCE_TSV networkstack e1dbadce60dc080d15b58a014b0dcf9400e24de23fa00b287a5a982bfebda2ee
+

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<info>
+	<model>
+	QG;X390;
+	</model>
+	<build>saga_x6_5091s_v12_20160612;MW101_D26CH_V1.8_20251227;MW101_D26CH_V2.2_20260128;MW101_D26CH_V2.4_20260208;MW101_D26CH_V2.5_20260314;MW101_D26CH_V2.7_20260327;MW101_D26CH_V3.0_20260402;MW101_D26CH_V3.2_20260420;</build>
+	<!-- <fingerprint>
+	Xiaomi/olive/olive:10/QKQ1.191014.001/V11.0.1.0.QCNCNXM:user/release-keys__2020-06-01
+	</fingerprint>
+	<fingerprint_P>
+	Xiaomi/olive/olive:10/QKQ1.191014.001/V11.0.1.0.QCNCNXM:user/release-keys__2020-06-01
+	</fingerprint_P> -->
+	<!--<pay_info>SPRD:TK Watch</pay_info> -->
+ </info>
